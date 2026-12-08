@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《艺术概论》全景考点与材料分析题图谱</title>
+    <script>
+        (function() {
+            try {
+                var t = localStorage.getItem('art336-eye-theme');
+                if (t === 'light' || t === 'eye' || t === 'dark') {
+                    document.documentElement.setAttribute('data-theme', t);
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <style>
+        /* 默认主题：日间浅色模式（关闭护眼） */
+        :root,
+        [data-theme="light"] {
+            --bg-primary: #f4f6fb;
+            --bg-secondary: #ffffff;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f8fafc;
+            --bg-header: linear-gradient(135deg, #ffffff 0%, #eef2ff 100%);
+            --border-header: #dde4f0;
+            --header-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+            --title-gradient: linear-gradient(to right, #1e1b4b, #4338ca, #6366f1);
+            --badge-bg: linear-gradient(135deg, #4f46e5, #7c3aed);
+            --text-primary: #1e293b;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent-primary: #4f46e5;
+            --accent-secondary: #7c3aed;
+            --accent-glow: rgba(79, 70, 229, 0.16);
+            --accent-soft-bg: rgba(79, 70, 229, 0.1);
+            --accent-soft-border: rgba(79, 70, 229, 0.25);
+            --accent-soft-text: #4338ca;
+            --gold: #d97706;
+            --emerald: #059669;
+            --rose: #e11d48;
+            --cyan: #0891b2;
+            --border-color: #e2e8f0;
+            --divider-color: #eef2f7;
+            --surface-muted: #f1f5f9;
+            --surface-muted-border: #cbd5e1;
+            --input-bg: #ffffff;
+            --input-border: #cbd5e1;
+            --input-focus-bg: #ffffff;
+            --banner-bg: linear-gradient(135deg, #ffffff 0%, #eef2ff 100%);
+            --banner-border: #dbe4ff;
+            --banner-badge-bg: rgba(217, 119, 6, 0.1);
+            --banner-badge-border: rgba(217, 119, 6, 0.3);
+            --banner-badge-text: #b45309;
+            --quote-bg: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+            --quote-text: #0f172a;
+            --analysis-bg: #f8fafc;
+            --analysis-border: #e2e8f0;
+            --scenario-bg: #fffbeb;
+            --scenario-border: rgba(217, 119, 6, 0.45);
+            --scenario-text: #92400e;
+            --thesis-bg: #ecfdf5;
+            --thesis-border: rgba(5, 150, 105, 0.35);
+            --thesis-text: #065f46;
+            --template-bg: #eff6ff;
+            --template-border: #bfdbfe;
+            --template-text: #1e40af;
+            --case-text: #4338ca;
+            --recite-bg: rgba(245, 158, 11, 0.12);
+            --recite-border: rgba(217, 119, 6, 0.35);
+            --recite-text: #b45309;
+            --recite-active-bg: #f59e0b;
+            --recite-active-text: #ffffff;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --shadow-card: 0 6px 20px -6px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+            --shadow-card-hover: 0 12px 26px -6px rgba(79, 70, 229, 0.14);
+        }
+
+        /* 暖纸护眼模式（低蓝光柔和纸感，久读不累） */
+        [data-theme="eye"] {
+            --bg-primary: #efe8d5;
+            --bg-secondary: #f9f4e6;
+            --bg-card: #f9f4e6;
+            --bg-card-hover: #f3ecd9;
+            --bg-header: linear-gradient(135deg, #f6efdd 0%, #e8dfc6 100%);
+            --border-header: #d5c7a7;
+            --header-shadow: 0 4px 16px rgba(74, 58, 30, 0.08);
+            --title-gradient: linear-gradient(to right, #2f291e, #3f6a34, #557a3f);
+            --badge-bg: linear-gradient(135deg, #4b773c, #648c48);
+            --text-primary: #2c261c;
+            --text-secondary: #564c3b;
+            --text-muted: #7c705c;
+            --accent-primary: #4b773c;
+            --accent-secondary: #648c48;
+            --accent-glow: rgba(75, 119, 60, 0.18);
+            --accent-soft-bg: rgba(75, 119, 60, 0.12);
+            --accent-soft-border: rgba(75, 119, 60, 0.3);
+            --accent-soft-text: #345828;
+            --gold: #a86410;
+            --emerald: #2f6f3b;
+            --rose: #b83b46;
+            --cyan: #2a6c75;
+            --border-color: #dad0b5;
+            --divider-color: #e6ddc5;
+            --surface-muted: #ece3cc;
+            --surface-muted-border: #cfc19f;
+            --input-bg: #fcf8ee;
+            --input-border: #cbbd9c;
+            --input-focus-bg: #fffdf7;
+            --banner-bg: linear-gradient(135deg, #faf5e7 0%, #eee5cc 100%);
+            --banner-border: #d7c9a6;
+            --banner-badge-bg: rgba(168, 100, 16, 0.12);
+            --banner-badge-border: rgba(168, 100, 16, 0.35);
+            --banner-badge-text: #8a500b;
+            --quote-bg: linear-gradient(135deg, #f2ead5 0%, #e9dfc6 100%);
+            --quote-text: #221d15;
+            --analysis-bg: #f3ecda;
+            --analysis-border: #dfd4b8;
+            --scenario-bg: rgba(184, 120, 24, 0.11);
+            --scenario-border: rgba(168, 100, 16, 0.45);
+            --scenario-text: #6e420b;
+            --thesis-bg: rgba(65, 122, 68, 0.12);
+            --thesis-border: rgba(65, 122, 68, 0.38);
+            --thesis-text: #224f28;
+            --template-bg: rgba(54, 102, 114, 0.09);
+            --template-border: rgba(54, 102, 114, 0.34);
+            --template-text: #214954;
+            --case-text: #3c632e;
+            --recite-bg: rgba(168, 100, 16, 0.12);
+            --recite-border: rgba(168, 100, 16, 0.35);
+            --recite-text: #7d490a;
+            --recite-active-bg: #b87314;
+            --recite-active-text: #fffdf7;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --shadow-card: 0 6px 18px -6px rgba(68, 53, 24, 0.1), 0 2px 6px -2px rgba(68, 53, 24, 0.05);
+            --shadow-card-hover: 0 12px 24px -6px rgba(75, 119, 60, 0.16);
+        }
+
+        /* 暗黑夜间护眼模式（原版深邃蓝黑风格） */
+        [data-theme="dark"] {
+            --bg-primary: #0b0f19;
+            --bg-secondary: #111827;
+            --bg-card: #1f2937;
+            --bg-card-hover: #1e293b;
+            --bg-header: linear-gradient(135deg, #111827 0%, #1e1b4b 100%);
+            --border-header: #312e81;
+            --header-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+            --title-gradient: linear-gradient(to right, #ffffff, #c7d2fe, #a5b4fc);
+            --badge-bg: linear-gradient(135deg, #4f46e5, #7c3aed);
+            --text-primary: #f9fafb;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --accent-primary: #6366f1;
+            --accent-secondary: #8b5cf6;
+            --accent-glow: rgba(99, 102, 241, 0.25);
+            --accent-soft-bg: rgba(99, 102, 241, 0.15);
+            --accent-soft-border: rgba(99, 102, 241, 0.3);
+            --accent-soft-text: #a5b4fc;
+            --gold: #f59e0b;
+            --emerald: #10b981;
+            --rose: #f43f5e;
+            --cyan: #06b6d4;
+            --border-color: #374151;
+            --divider-color: rgba(255, 255, 255, 0.08);
+            --surface-muted: #1e293b;
+            --surface-muted-border: #334155;
+            --input-bg: #1e293b;
+            --input-border: #475569;
+            --input-focus-bg: #0f172a;
+            --banner-bg: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            --banner-border: #334155;
+            --banner-badge-bg: rgba(245, 158, 11, 0.12);
+            --banner-badge-border: rgba(245, 158, 11, 0.3);
+            --banner-badge-text: #f59e0b;
+            --quote-bg: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.8) 100%);
+            --quote-text: #e2e8f0;
+            --analysis-bg: #131c2e;
+            --analysis-border: #1e293b;
+            --scenario-bg: rgba(245, 158, 11, 0.08);
+            --scenario-border: rgba(245, 158, 11, 0.3);
+            --scenario-text: #fde68a;
+            --thesis-bg: rgba(16, 185, 129, 0.08);
+            --thesis-border: rgba(16, 185, 129, 0.3);
+            --thesis-text: #a7f3d0;
+            --template-bg: #0f172a;
+            --template-border: #334155;
+            --template-text: #93c5fd;
+            --case-text: #a5b4fc;
+            --recite-bg: rgba(245, 158, 11, 0.1);
+            --recite-border: rgba(245, 158, 11, 0.3);
+            --recite-text: #fbbf24;
+            --recite-active-bg: #f59e0b;
+            --recite-active-text: #000000;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --shadow-card: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+            --shadow-card-hover: 0 15px 30px -5px rgba(0, 0, 0, 0.7);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* Header Bar */
+        header {
+            background: var(--bg-header);
+            border-bottom: 1px solid var(--border-header);
+            padding: 20px 32px;
+            box-shadow: var(--header-shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: background 0.25s ease, border-color 0.25s ease;
+        }
+
+        .header-container {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .title-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .title-left {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .main-title {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: var(--title-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .version-badge {
+            font-size: 12px;
+            font-weight: 600;
+            background: var(--badge-bg);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            letter-spacing: 0.4px;
+            border: 1px solid rgba(255,255,255,0.2);
+            -webkit-text-fill-color: #fff;
+        }
+
+        .sub-title {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* 护眼与主题切换控件 */
+        .theme-switcher {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--surface-muted);
+            padding: 4px;
+            border-radius: 10px;
+            border: 1px solid var(--surface-muted-border);
+            flex-shrink: 0;
+        }
+
+        .theme-btn {
+            padding: 7px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            border-radius: 7px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+        }
+
+        .theme-btn:hover {
+            color: var(--text-primary);
+            background: var(--accent-soft-bg);
+        }
+
+        .theme-btn.active {
+            background: var(--accent-primary);
+            color: #ffffff;
+            box-shadow: 0 2px 8px var(--accent-glow);
+        }
+
+        /* Tool Bar Controls */
+        .toolbar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 240px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 11px 16px 11px 42px;
+            background: var(--input-bg);
+            border: 1px solid var(--input-border);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-size: 14px;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .search-box input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+            background: var(--input-focus-bg);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            fill: var(--text-muted);
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--surface-muted);
+            padding: 4px;
+            border-radius: 10px;
+            border: 1px solid var(--surface-muted-border);
+        }
+
+        .filter-btn {
+            padding: 7px 13px;
+            font-size: 13px;
+            font-weight: 500;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .filter-btn:hover {
+            color: var(--text-primary);
+        }
+
+        .filter-btn.active {
+            background: var(--accent-primary);
+            color: #ffffff;
+            box-shadow: 0 2px 8px var(--accent-glow);
+        }
+
+        .recite-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--recite-bg);
+            border: 1px solid var(--recite-border);
+            color: var(--recite-text);
+            padding: 8px 15px;
+            border-radius: 10px;
+            font-size: 13.5px;
+            font-weight: 600;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .recite-toggle:hover {
+            filter: brightness(0.96);
+        }
+
+        .recite-toggle.active {
+            background: var(--recite-active-bg);
+            color: var(--recite-active-text);
+            border-color: var(--recite-active-bg);
+            font-weight: 700;
+        }
+
+        /* App Layout */
+        .app-body {
+            display: flex;
+            flex: 1;
+            max-width: 1600px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 24px 32px 60px;
+            gap: 28px;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            width: 340px;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .sidebar-header {
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            padding-left: 8px;
+            margin-bottom: 2px;
+        }
+
+        .nav-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .nav-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            position: relative;
+        }
+
+        .nav-card:hover {
+            border-color: var(--accent-primary);
+            background: var(--bg-card-hover);
+            transform: translateX(4px);
+        }
+
+        .nav-card.active {
+            background: var(--accent-soft-bg);
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 14px var(--accent-glow);
+        }
+
+        .nav-card.active::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--accent-primary);
+            border-radius: var(--radius-md) 0 0 var(--radius-md);
+        }
+
+        .nav-icon {
+            font-size: 22px;
+            line-height: 1;
+            padding-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .nav-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .nav-name {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .nav-count {
+            font-size: 11px;
+            background: var(--surface-muted);
+            color: var(--text-secondary);
+            padding: 2px 7px;
+            border-radius: 999px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .nav-desc {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.45;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* Main Content View */
+        .content-area {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .chapter-banner {
+            background: var(--banner-bg);
+            border: 1px solid var(--banner-border);
+            border-radius: var(--radius-lg);
+            padding: 22px 24px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+        }
+
+        .chapter-banner::after {
+            content: "";
+            position: absolute;
+            right: -20px;
+            top: -20px;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .banner-title {
+            font-size: 21px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .banner-summary {
+            font-size: 14px;
+            color: var(--text-secondary);
+            max-width: 900px;
+            line-height: 1.65;
+        }
+
+        .banner-badge {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--banner-badge-text);
+            background: var(--banner-badge-bg);
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--banner-badge-border);
+        }
+
+        /* Cards List */
+        .cards-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .item-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: var(--shadow-card);
+            transition: all 0.25s ease;
+            position: relative;
+        }
+
+        .item-card:hover {
+            border-color: var(--accent-primary);
+            box-shadow: var(--shadow-card-hover);
+        }
+
+        /* Card Header */
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--divider-color);
+        }
+
+        .figure-group {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .figure-name {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .figure-identity {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .badge-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .topic-badge {
+            font-size: 12px;
+            font-weight: 700;
+            background: var(--accent-soft-bg);
+            color: var(--accent-soft-text);
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--accent-soft-border);
+        }
+
+        .source-tag {
+            font-size: 11.5px;
+            background: var(--surface-muted);
+            color: var(--text-secondary);
+            padding: 3px 8px;
+            border-radius: 4px;
+            border: 1px solid var(--surface-muted-border);
+        }
+
+        /* Quote Box */
+        .quote-box {
+            background: var(--quote-bg);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            padding: 16px 20px;
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .quote-text {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--quote-text);
+            font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+            letter-spacing: 0.3px;
+            line-height: 1.75;
+        }
+
+        .detailed-text {
+            margin-top: 10px;
+            font-size: 13.5px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+        }
+
+        /* Analysis & Expansion Container */
+        .analysis-container {
+            background: var(--analysis-bg);
+            border: 1px solid var(--analysis-border);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .section-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .prompt-scenario {
+            background: var(--scenario-bg);
+            border: 1px dashed var(--scenario-border);
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 13.5px;
+            color: var(--scenario-text);
+            line-height: 1.6;
+        }
+
+        .thesis-box {
+            background: var(--thesis-bg);
+            border: 1px solid var(--thesis-border);
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 13.5px;
+            color: var(--thesis-text);
+            line-height: 1.65;
+        }
+
+        .network-title {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .network-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .network-item {
+            font-size: 13.5px;
+            color: var(--text-secondary);
+            padding-left: 18px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .network-item::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+            font-size: 11px;
+            top: 2px;
+        }
+
+        .essay-template {
+            background: var(--template-bg);
+            border: 1px solid var(--template-border);
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 13.5px;
+            color: var(--template-text);
+            font-style: normal;
+            line-height: 1.65;
+        }
+
+        .contemporary-case {
+            font-size: 13px;
+            color: var(--case-text);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.6;
+        }
+
+        /* Card Action Bar */
+        .card-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+            padding-top: 12px;
+            border-top: 1px solid var(--divider-color);
+        }
+
+        .card-category {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .card-category-value {
+            color: var(--accent-soft-text);
+            font-weight: 600;
+        }
+
+        .action-btn {
+            background: var(--surface-muted);
+            border: 1px solid var(--surface-muted-border);
+            color: var(--text-secondary);
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .action-btn:hover {
+            background: var(--accent-primary);
+            color: #fff;
+            border-color: var(--accent-primary);
+        }
+
+        /* Recitation Mode Styles（兼容桌面悬停 + 手机点击显隐） */
+        body.recite-active .quote-text,
+        body.recite-active .thesis-box,
+        body.recite-active .network-item {
+            filter: blur(5px);
+            user-select: none;
+            transition: filter 0.25s ease;
+            cursor: pointer;
+        }
+
+        body.recite-active .quote-text:hover,
+        body.recite-active .thesis-box:hover,
+        body.recite-active .network-item:hover,
+        body.recite-active .quote-text.revealed,
+        body.recite-active .thesis-box.revealed,
+        body.recite-active .network-item.revealed {
+            filter: blur(0);
+            user-select: text;
+        }
+
+        /* 右下角悬浮快捷栏（方便手机端随时开关护眼模式与返回顶部） */
+        .floating-dock {
+            position: fixed;
+            right: 20px;
+            bottom: 24px;
+            z-index: 900;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .fab-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--border-color);
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+            cursor: pointer;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        .fab-btn:hover {
+            border-color: var(--accent-primary);
+            transform: translateY(-2px);
+        }
+
+        .fab-btn.hidden {
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(10px);
+        }
+
+        /* Toast Alert */
+        .toast {
+            position: fixed;
+            bottom: 28px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--emerald);
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 13.5px;
+            font-weight: 600;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.28);
+            display: none;
+            z-index: 1000;
+            white-space: nowrap;
+            animation: fadeIn 0.25s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translate(-50%, 10px); }
+            to { opacity: 1; transform: translate(-50%, 0); }
+        }
+
+        /* Empty State */
+        .empty-state {
+            padding: 60px 20px;
+            text-align: center;
+            color: var(--text-muted);
+        }
+        .empty-state h3 {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        /* 平板响应式 */
+        @media (max-width: 1024px) {
+            .app-body {
+                flex-direction: column;
+                padding: 16px 20px 60px;
+                gap: 18px;
+            }
+            .sidebar {
+                width: 100%;
+            }
+            .nav-list {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+        }
+
+        /* 手机端深度适配 */
+        @media (max-width: 768px) {
+            header {
+                position: relative;
+                padding: 14px 14px 12px;
+            }
+            .header-container {
+                gap: 10px;
+            }
+            .title-row {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+            .main-title {
+                font-size: 18px;
+                gap: 6px;
+            }
+            .version-badge {
+                font-size: 11px;
+                padding: 2px 8px;
+            }
+            .sub-title {
+                font-size: 12px;
+                line-height: 1.45;
+            }
+            .theme-switcher {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .theme-btn {
+                flex: 1;
+                justify-content: center;
+                padding: 7px 8px;
+                font-size: 12.5px;
+            }
+            .toolbar {
+                gap: 8px;
+            }
+            .search-box {
+                min-width: 100%;
+            }
+            .search-box input {
+                padding: 10px 14px 10px 38px;
+                font-size: 14px;
+            }
+            .filter-group {
+                flex: 1;
+                justify-content: space-between;
+            }
+            .filter-btn {
+                flex: 1;
+                padding: 7px 8px;
+                font-size: 12.5px;
+                text-align: center;
+            }
+            .recite-toggle {
+                width: 100%;
+                justify-content: center;
+                padding: 8px 12px;
+                font-size: 13px;
+            }
+            .app-body {
+                padding: 12px 12px 76px;
+                gap: 14px;
+            }
+            .sidebar-header {
+                font-size: 12px;
+                padding-left: 2px;
+            }
+            /* 手机端章节横向滑条，首屏直达内容 */
+            .nav-list {
+                display: flex;
+                flex-direction: row;
+                overflow-x: auto;
+                gap: 8px;
+                padding-bottom: 6px;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }
+            .nav-list::-webkit-scrollbar {
+                display: none;
+            }
+            .nav-card {
+                flex: 0 0 auto;
+                padding: 9px 12px;
+                gap: 8px;
+                align-items: center;
+                border-radius: 10px;
+            }
+            .nav-card:hover {
+                transform: none;
+            }
+            .nav-icon {
+                font-size: 18px;
+                padding-top: 0;
+            }
+            .nav-name {
+                font-size: 13px;
+                margin-bottom: 0;
+                white-space: nowrap;
+            }
+            .nav-count {
+                font-size: 10.5px;
+                padding: 1px 6px;
+            }
+            .nav-desc {
+                display: none;
+            }
+            .chapter-banner {
+                padding: 16px;
+                border-radius: 14px;
+            }
+            .banner-title {
+                font-size: 17px;
+            }
+            .banner-summary {
+                font-size: 13px;
+            }
+            .item-card {
+                padding: 16px 14px;
+                border-radius: 14px;
+            }
+            .figure-name {
+                font-size: 17px;
+            }
+            .figure-identity {
+                font-size: 12px;
+            }
+            .quote-box {
+                padding: 12px 14px;
+            }
+            .quote-text {
+                font-size: 15px;
+            }
+            .analysis-container {
+                padding: 14px 12px;
+                gap: 12px;
+            }
+            .prompt-scenario,
+            .thesis-box,
+            .essay-template,
+            .network-item {
+                font-size: 13px;
+            }
+            .floating-dock {
+                right: 14px;
+                bottom: 18px;
+            }
+            .fab-btn {
+                width: 42px;
+                height: 42px;
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-container">
+            <div class="title-row">
+                <div class="title-left">
+                    <div class="main-title">
+                        <span>🎓</span>
+                        <span>《艺术概论》全景考点与材料分析题图谱</span>
+                        <span class="version-badge">2027 考研 336 / 艺术基础高分专项增强版</span>
+                    </div>
+                    <div class="sub-title">
+                        朱晓军《艺术概论教程》× 马工程《艺术学概论》双教材原版引语 · 知识归类 · 考场分析题破题扩散
+                    </div>
+                </div>
+
+                <!-- 护眼模式与显示模式开关（一键开启/关闭） -->
+                <div class="theme-switcher" id="themeSwitcher" role="group" aria-label="护眼模式开关">
+                    <button class="theme-btn" data-theme="light" title="关闭护眼模式，切换为明亮日间白底">☀️ 日间(关)</button>
+                    <button class="theme-btn" data-theme="eye" title="开启暖纸护眼模式，低蓝光久看不累">🌿 暖纸护眼</button>
+                    <button class="theme-btn" data-theme="dark" title="开启暗黑护眼模式，适合夜间阅读">🌙 暗黑护眼</button>
+                </div>
+            </div>
+
+            <!-- Toolbar Controls -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24"><path d="M10 18a7.952 7.952 0 0 0 4.897-1.688l4.396 4.396 1.414-1.414-4.396-4.396A7.952 7.952 0 0 0 18 10c0-4.411-3.589-8-8-8s-8 3.589-8 8 3.589 8 8 8zm0-14c3.309 0 6 2.691 6 6s-2.691 6-6 6-6-2.691-6-6 2.691-6 6-6z"/></svg>
+                    <input type="text" id="searchInput" placeholder="搜索学者名 (如 杜尚/海德格尔/孔子)、考点 (如 体制/物因素/巫术说/灵光/风格即人)...">
+                </div>
+
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">全部书源</button>
+                    <button class="filter-btn" data-filter="朱晓军版">朱晓军版</button>
+                    <button class="filter-btn" data-filter="马工程版">马工程版</button>
+                </div>
+
+                <div class="recite-toggle" id="reciteToggle" title="开启后名言与答题要点自动虚化，电脑悬停或手机点击即可显示">
+                    <span>🧠</span>
+                    <span>背诵自测模式</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="app-body">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">艺术概论标准考纲架构</div>
+            <div id="navContainer" class="nav-list">
+                <!-- Dynamically generated navigation cards -->
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content-area">
+            <div id="chapterBanner" class="chapter-banner">
+                <!-- Dynamically generated chapter summary banner -->
+            </div>
+
+            <div id="cardsContainer" class="cards-grid">
+                <!-- Dynamically generated knowledge cards -->
+            </div>
+        </main>
+    </div>
+
+    <!-- 右下角悬浮快捷操作栏（手机端随时切换护眼模式/返回顶部） -->
+    <div class="floating-dock">
+        <button class="fab-btn" id="quickThemeBtn" title="一键切换 日间 / 暖纸护眼 / 暗黑护眼">☀️</button>
+        <button class="fab-btn hidden" id="backToTopBtn" title="返回顶部">↑</button>
+    </div>
+
+    <div id="toast" class="toast">已成功复制答题金句与知识点！</div>
+
+    <!-- Data Injection & Interactive Scripts -->
+    <script>
+        const RAW_DATA = {"title": "《艺术概论》全景考点与材料分析题图谱", "subtitle": "朱晓军《艺术概论教程》× 马工程《艺术学概论》双教材原版引语 · 知识归类 · 考场分析题破题扩散", "version": "2027 考研 336 / 艺术基础高分专项增强版", "chapters": [{"id": "concept_institution", "name": "第一章 艺术观念与艺术体制", "icon": "🏛️", "summary": "从传统本质主义定义（摹仿、表现、形式）到现代艺术危机（杜尚《泉》）、艺术界理论（丹托）、体制论（迪基）与家族相似性（维特根斯坦）的演进脉络。", "exam_frequency": "★★★★★（极高频，分析题必考）", "items": [{"figure": "马塞尔·杜尚 (Marcel Duchamp)", "identity": "达达主义核心代表 · 概念艺术之父 (法国/美国)", "topic": "杜尚《泉》与“现成品”对传统艺术定义的解构", "category": "艺术体制 / 艺术观念危机", "sources": [{"book": "朱晓军版", "page": "原书 P1 / 扫描件 P20", "section": "0.1 从“喷泉”门事件说起"}, {"book": "马工程版", "page": "原书 P15 / 扫描件 P23", "section": "第一章 艺术观念"}], "quote": "“这件小便池是否是由马特先生亲手制作的并不重要，关键是他选择并赋予了它新的意义。”", "detailed_text": "1917年纽约独立艺术家协会展览上，杜尚将一个在五金店购买的普通男用小便池颠倒摆放，签上化名‘R. Mutt 1917’并命名为《泉》（Fountain）送展。这一事件标志着艺术从‘视觉愉悦的视网膜艺术’转向‘观念与思想的哲学思辨’，彻底打破了艺术品必须由艺术家亲手技艺制作的传统神话。", "analysis_guide": {"prompt_scenario": "材料题通常给出杜尚《泉》、卡特兰将香蕉用胶带粘在墙上的《喜剧演员》，提问：'为什么一件普通的日常用品/现成品能够被称为艺术品？谈谈艺术边界与定义的演变。'", "breakthrough_thesis": "杜尚的现成品艺术终结了传统艺术‘技艺至上’与‘摹仿客体’的美学规范，标志着艺术本质从‘物理对象的内在属性’转向‘阐释语境与体制确认’，确立了‘观念即艺术’的现代艺术范式。", "knowledge_network": ["横向关联：阿瑟·丹托《艺术界》（The Artworld）与沃霍尔《布里洛盒子》——没有理论的气氛，它就只是普通的包装盒；", "理论纵深：乔治·迪基‘艺术体制理论’（Institutional Theory）——由代表艺术界的一批人授予其被欣赏的地位；", "方法论反思：维特根斯坦‘家族相似性’——艺术不存在一个跨时空固定不变的本质（反本质主义）；", "前沿延展：AI生成艺术（Midjourney/Sora生成图像）是否是数字时代的‘新现成品’？人类艺术家的角色是否退化为‘提示词的选择者（如同杜尚的选择）’？"], "essay_template": "杜尚《泉》的革命性不在于形态的创新，而在于本体论层面的哲学追问。正如丹托所言，使某物成为艺术的不是肉眼所见的形式，而是艺术理论的氛围与艺术史的知识。在考场分析材料题时，应从【创作主体角色重构】、【物性媒介与观念剥离】、【艺术体制确权机制】三个层次逐级展开论述。", "contemporary_case": "徐冰《天书》与《地书》、达明安·赫斯特浸泡在福尔马林中的鲨鱼《生者对死者无动于衷》、当代NFT数字艺术。"}}, {"figure": "阿瑟·丹托 (Arthur C. Danto)", "identity": "当代著名哲学家 · 艺术批评家 · 哥伦比亚大学教授 (美国)", "topic": "“艺术界”理论 (The Artworld) 与艺术终结论", "category": "艺术体制 / 艺术哲学", "sources": [{"book": "朱晓军版", "page": "原书 P4 / 扫描件 P23", "section": "0.1 从“喷泉”门事件说起"}, {"book": "马工程版", "page": "原书 P16 / 扫描件 P24", "section": "第一章 艺术观念"}], "quote": "“要将某物看作是艺术，需要某种肉眼无法看到的东西——一种艺术理论的氛围，一种艺术史的知识：这就是艺术界。”", "detailed_text": "1964年，丹托在纽约稳定画廊看到安迪·沃霍尔展出的《布里洛盒子》（仿造超市洗洁精包装木盒）。丹托敏锐地指出，在纯粹感官外观上，《布里洛盒子》与超市纸箱毫无差别（不可辨识物问题）。由此提出：决定艺术品身份的不再是视网膜能看见的物理属性，而是‘艺术理论的氛围与艺术史的历史意识’。", "analysis_guide": {"prompt_scenario": "材料题给出艺术品与日常工业复制品难以肉眼分辨的案例（如波普艺术、观念装置），提问：'何谓艺术界？它在当代艺术确权中扮演何种角色？'", "breakthrough_thesis": "丹托‘艺术界’理论从本体论上解决了‘感知上不可分辨物’的艺术合法性问题，宣告了艺术自我反思时代的到来——艺术最终将自身转变为哲学。", "knowledge_network": ["前接杜尚：杜尚提出问题（小便池为何是艺术？），丹托给出哲学解答（因为艺术界的理论赋予了它资格）；", "后接迪基：迪基将丹托偏向哲学的‘理论氛围’，世俗化改造为包含画廊、美术馆、策展人、收藏家的‘社会制度机制’；", "黑格尔预言的实现：黑格尔曾预言‘艺术走向哲学，终将终结’，丹托认为沃霍尔的布里洛盒子正是艺术向哲学飞跃的终点。"], "essay_template": "面对材料中‘日常物如何升华为艺术品’的设问，首句切入：‘决定一件物品是否为艺术品的，从不是其材质的贵贱或工艺的繁复，而是其所嵌入的艺术理论谱系与艺术界的阐释网络。’", "contemporary_case": "安迪·沃霍尔《金宝汤罐头》、当代电影中对波普文化与消费主义符号的互文挪用。"}}, {"figure": "乔治·迪基 (George Dickie)", "identity": "美学家 · 芝加哥伊利诺伊大学教授 (美国)", "topic": "艺术体制理论 (Institutional Theory of Art) / 机构论", "category": "艺术体制 / 制度学派", "sources": [{"book": "朱晓军版", "page": "原书 P5 / 扫描件 P24", "section": "0.1 从“喷泉”门事件说起"}, {"book": "马工程版", "page": "原书 P16 / 扫描件 P24", "section": "第一章 艺术观念"}], "quote": "“艺术品是在分类意义上的一件人工制品，它由代表某一社会体制（艺术界）的一个或一组人，授予其被欣赏的候选者地位。”", "detailed_text": "迪基在吸收丹托思想的基础上，构建了严密的‘艺术体制论’。他认为艺术品成立必须具备两大核心要素：①必须是一件‘人工制品’（即便是现成品，也是经过挑选、命名、挪用而变成人工制品）；②必须由‘艺术界的代理人’（如美术馆长、批评家、策展人、评委）通过展览、评价、收购等体制化行为，赋予其‘被欣赏的地位’。", "analysis_guide": {"prompt_scenario": "材料题考查‘艺术展览体制、策展人权力、美术馆空间对艺术作品的神圣化重塑’，或考查大众文化与严肃艺术的边界。", "breakthrough_thesis": "艺术体制理论揭示了艺术品地位的社会学建构本质，指出‘艺术’并非先验存在的神圣光环，而是一种在特定文化制度、社会权力与规范中被生产出来的社会共识。", "knowledge_network": ["批判反思：迪基体制论被批评陷入‘循环论证’（艺术界认可的是艺术品，制造艺术品的是艺术界），且带有精英主义垄断色彩；", "学术勾连：布尔迪厄（Pierre Bourdieu）‘场域理论与文化资本’——艺术体制背后是阶层趣味与文化权力的再生产；", "影视传播学扩散：电影节评审制度（戛纳、威尼斯等电影节如何通过评奖体制塑造艺术电影的标准）。"], "essay_template": "在论述艺术体制时，可套用：‘迪基的体制理论揭示出，美术馆的白盒子空间与评奖体制不仅是展示的物理容器，更是赋予客体以艺术合法性的权力装置。’", "contemporary_case": "巴塞尔艺术博览会上的观念拍卖、金棕榈/奥斯卡评奖机制对全球视听美学趣味的规训。"}}, {"figure": "路德维希·维特根斯坦 (Ludwig Wittgenstein)", "identity": "分析哲学奠基人 · 20世纪最伟大哲学家之一 (奥地利/英国)", "topic": "“家族相似性” (Family Resemblance) 与反本质主义", "category": "艺术哲学 / 语言哲学", "sources": [{"book": "朱晓军版", "page": "原书 P12 / 扫描件 P31", "section": "0.2 艺术是什么：一个难以回答的问题"}, {"book": "马工程版", "page": "原书 P14 / 扫描件 P22", "section": "第一章 艺术观念"}], "quote": "“不要说‘它们必定有什么共同之处’，而要‘看一看它们是否有什么共同之处’……我们看到的是一张复杂的、互相交织的重叠网络，有时候是总体的相似，有时候是细节的相似。”", "detailed_text": "在《哲学研究》中，维特根斯坦举了‘游戏’的例子：棋类游戏、球类游戏、纸牌游戏之间并没有所有游戏都共有的单一本质，而是像一个家族成员之间鼻子相似、眼睛相似或身材相似的‘家族相似性’。美学分析学者韦兹（Morris Weitz）将其引入艺术理论，指出‘艺术是一个开放概念’，试图给艺术下单一封闭定义的企图注定要破产。", "analysis_guide": {"prompt_scenario": "论述题提问：'为什么说给艺术下定义是徒劳的？如何理解艺术边界的无限开放性与动态延展？'", "breakthrough_thesis": "家族相似性理论打破了传统美学执迷于寻找‘终极本质’的排他性思维，将艺术界定确立为一个包容多元形态、动态演化的开放系统。", "knowledge_network": ["反传统本质主义：彻底瓦解了柏拉图‘理式摹仿说’、黑格尔‘理念显现说’等宏大形而上学定义；", "解题应用：当面对新媒介艺术、生成式AI视听、互动戏剧等挑战传统艺术概念的材料时，用维特根斯坦家族相似性破题最为切题有力。"], "essay_template": "以维特根斯坦‘家族相似性’为立论支撑，可以写道：‘艺术并非由先验的单一属性所圈定，而是由不断交织、重叠的审美经验构成的动态光谱。面对数字媒介与AI生成的新形态，我们不应将其机械排斥在艺术殿堂之外，而应在开放的概念视域下审视其与传统艺术经验的血缘共振。’", "contemporary_case": "沉浸式戏剧《不眠之夜》、VR虚拟现实交互艺术、电子竞技是否属于‘第九艺术’的争论。"}}, {"figure": "柏拉图 (Plato)", "identity": "古希腊客观唯心主义哲学家 · 西方哲学之父", "topic": "摹仿说：床喻（理式-现实-艺术）与艺术是“影子的影子”", "category": "传统艺术观念 / 摹仿再现", "sources": [{"book": "朱晓军版", "page": "原书 P2 / 扫描件 P21", "section": "0.1 从“喷泉”门事件说起"}, {"book": "马工程版", "page": "原书 P17 / 扫描件 P25", "section": "第一章 艺术观念"}], "quote": "“床有三种：一是上帝制造的理式之床；二是木匠仿造的现实之床；三是画家描画的画中之床……画家所摹仿的只是感性事物的幻相，与真理隔着三层。”", "detailed_text": "柏拉图在《理想国》卷十中系统阐述了其摹仿论。他认为世界的最高真实是超验的‘理式’（Idea），现实世界是对理式的摹仿，而艺术家则是对现实世界的感性外表进行摹仿。因此，艺术作品是‘摹本的摹本’、‘影子的影子’，缺乏本体论真实性与认识价值，甚至会挑动人的低劣欲望，因而主张将诗人逐出理想国。", "analysis_guide": {"prompt_scenario": "材料题通常给出古典具象绘画、现实主义影视逼真再现的案例，考察西方艺术‘再现-摹仿’传统的历史源流与哲学局限。", "breakthrough_thesis": "柏拉图从客观唯心主义出发，确立了西方古典美学‘再现/摹仿’论的原始基石，但其贬低艺术感性价值的哲学预设，也诱发了后世亚里士多德对艺术认识价值与净化功能的正名。", "knowledge_network": ["承转亚里士多德：亚里士多德反驳柏拉图，提出艺术摹仿不是机械抄袭，而是按照可然律与必然律揭示事物的普遍本质；", "反拨现代艺术：从柏拉图的‘追求逼真摹仿’到现代艺术‘反再现’（表现主义、抽象派）是一场美学范式巨变。"], "essay_template": "面对再现与真实的考题：‘从柏拉图将艺术贬为隔了三层的幻相，到巴赞将电影视作客观现实的渐近线，西方美学始终在“艺术与真实”的张力中探索其本体价值。’", "contemporary_case": "超高清虚幻引擎数字资产、电影视效中的逼真数字人与深伪技术（DeepFake）。"}}, {"figure": "卡尔·马克思 (Karl Marx)", "identity": "马克思主义创始人 · 伟大思想家与哲学家", "topic": "艺术生产论：艺术是“掌握世界的一种独特方式”与精神生产", "category": "马克思主义艺术观念 / 艺术生产", "sources": [{"book": "朱晓军版", "page": "原书 P14 / 扫描件 P33", "section": "0.3 艺术观念的演进"}, {"book": "马工程版", "page": "原书 P24 / 扫描件 P32", "section": "第一章 艺术观念"}], "quote": "“人也按照美的规律来构造……艺术的掌握世界的方式，是不同于理论的、宗教的、实践-精神的掌握世界的独特方式。”", "detailed_text": "马克思在《1844年经济学哲学手稿》及《〈政治经济学批判〉导言》中提出：艺术本质上是一种特殊的‘精神生产’。艺术作为社会意识形态的形式之一，受制于物质生产关系，但又具有相对独立性；艺术生产不仅创造了艺术对象，而且创造了懂得艺术和具有审美能力的公众；艺术生产与消费相互规定、辩证统一。", "analysis_guide": {"prompt_scenario": "材料题考查‘艺术产业化、文化消费主义、影视IP全产业链、艺术与经济基础的关系’。", "breakthrough_thesis": "马克思的‘艺术生产论’将艺术从虚无缥缈的神学灵感与唯心主义迷雾中解放出来，置于人类感性物质实践与社会生产关系的宏阔视野中，揭示了艺术作为精神劳动成果的社会历史本质。", "knowledge_network": ["生产与消费辩证法：没有艺术对象，就没有审美主体；没有消费需求，生产就无法完成自身；", "商品拜物教与文化工业反思：在资本主义工业条件下，艺术生产异化为文化商品的资本增殖工具（可衔接法兰克福学派阿多诺批判）。"], "essay_template": "论述影视产业或文化经济必背金句：‘正如马克思所揭示的，艺术生产不仅生产出被消费的对象，同时也生产出消费的手段与懂得审美的受众。在当前的文旅融合与视听产业繁荣中，我们既要遵循精神生产的审美自主性，又要警惕过度商业异化对人文价值的消解。’", "contemporary_case": "《流浪地球》系列引发的重工业电影制作体系升级、全链条文创衍生品开发与文化出海。"}}]}, {"id": "origin_development", "name": "第二章 艺术起源之谜", "icon": "🌱", "summary": "人类艺术发生史的五大主流学说：摹仿说、游戏说、巫术说、表现说、劳动说，以及以唯物史观为核心的多元综合发生论（李泽厚‘积淀说’）。", "exam_frequency": "★★★★★（极高频，名言默写与材料题题库焦点）", "items": [{"figure": "爱德华·泰勒 (Edward Tylor) & 詹姆斯·弗雷泽 (James Frazer)", "identity": "人类学奠基人 · 《原始文化》与《金枝》作者 (英国)", "topic": "巫术说 (Magical Theory)：原始艺术发生于巫术仪式与万物有灵", "category": "艺术起源 / 人类学巫术论", "sources": [{"book": "朱晓军版", "page": "原书 P24 / 扫描件 P43", "section": "1.1 艺术起源的主要学说"}, {"book": "马工程版", "page": "原书 P185 / 扫描件 P193", "section": "第七章 艺术的发展"}], "quote": "“原始人的岩洞壁画和图腾雕刻，决不是为了供人‘审美’而制作的，它们是具有实用功利的巫术道具，是为了借助‘交感巫术’去控制猎物和战胜自然。”", "detailed_text": "泰勒提出‘万物有灵论’（Animism），弗雷泽在《金枝》中系统阐述‘顺势巫术（同类相生）’与‘接触巫术’。法国考古学家雷纳克（Salomon Reinach）进一步总结：旧石器时代阿尔塔米拉和拉斯科洞穴壁画中描绘被长矛刺中的野牛、野鹿，并不是因为原始人热爱艺术，而是相信画出被杀的动物就能在实际狩猎中夺取其生命。巫术活动伴随的歌舞咒语构成了早期综合性艺术的胚胎。", "analysis_guide": {"prompt_scenario": "材料题通常给出原始岩画、傩戏面具、祭祀歌舞或古代青铜器饕餮纹样，提问：'结合材料分析艺术起源的动力与原始艺术的功能特征。'", "breakthrough_thesis": "巫术说揭示了艺术在起源阶段与原始生存功利的深层羁绊，阐明了‘审美’并非先验纯粹的产物，而是从原始宗教巫术的实践仪式中逐渐分化、升华而成的历史结晶。", "knowledge_network": ["李泽厚‘积淀说’核心支柱：由巫到礼，巫术图腾的狂热感性逐渐积淀为后世青铜礼器的狞厉之美与形式感；", "当代视听艺术溯源：电影理论中的‘木乃伊情结’（安德烈·巴赞）——电影起源于人类试图通过影像留存生命以抗拒死亡的时间巫术。"], "essay_template": "在材料分析中剖析仪式与艺术时：‘原始巫术活动是原始人把握未知的精神武器，艺术在发生之初并非无功利的审美把玩，而是一种以图腾与祭祀为媒介的生存实践。正如泰勒与弗雷泽所揭示的，正是巫术仪式中倾注的炽烈情感与控制欲望，催生了最早的舞蹈、造型与音律。’", "contemporary_case": "张艺谋《红高粱》中的‘祭酒神’与‘颠轿’仪式、电影《封神第一部》中的商代占卜与萨满祭祀视听呈现。"}}, {"figure": "席勒 (Friedrich Schiller) & 赫伯特·斯宾塞 (Herbert Spencer)", "identity": "狂飙突进运动领袖 / 哲学家 · 社会达尔文主义创立者 (德国/英国)", "topic": "游戏说 (Play Theory) / 过剩精力说：艺术起源于自由游戏与精力过剩", "category": "艺术起源 / 游戏美学", "sources": [{"book": "朱晓军版", "page": "原书 P22 / 扫描件 P41", "section": "1.1 艺术起源的主要学说"}, {"book": "马工程版", "page": "原书 P183 / 扫描件 P191", "section": "第七章 艺术的发展"}], "quote": "“只有当人是完全意义上的人的时候，他才游戏；只有当人游戏的时候，他才完全是人。”（席勒）", "detailed_text": "康德提出审美的‘无目的的合目的性’与想象力自由游戏；席勒在《审美教育书简》中将这一观点发扬光大，提出人兼具‘感性冲动’（物质必然）与‘形式冲动’（道德理性），唯有通过‘游戏冲动’才能协调二者，实现人格的全面自由。英国学者斯宾塞在此基础上从生物进化角度补充‘过剩精力说’：当高等动物维持生存的生理需求得到满足后，多余的精力便通过无实用目的的模拟游戏宣泄出来，进而演变为艺术创造。", "analysis_guide": {"prompt_scenario": "材料题考察儿童绘画、戏剧扮演、电子游戏互动艺术或‘无功利的游戏快感’，要求分析艺术创造的心理动机与人性价值。", "breakthrough_thesis": "游戏说深刻捕捉到了艺术创造中‘摆脱功利枷锁’与‘肯定主体精神自由’的核心本质，彰显了艺术超越物质匮乏、通向人性完整解放的崇高维度。", "knowledge_network": ["局限性批判：过剩精力说将艺术创造降格为纯粹生物学冲动，忽视了社会劳动实践与历史生产方式对艺术发生的决定性制约；", "当代‘游戏化’理论（Gamification）：沉浸式互动戏剧、开放世界电影游戏（如《黑神话：悟空》）打破被动受众边界，实现席勒式游戏冲动的高度激活。"], "essay_template": "论及艺术自由创造时套用：‘席勒的名言警示我们：艺术不仅是技能与形式的营建，更是人类在有限世界中追求无限自由的审美游戏。当创作者在虚构世界中安放想象力时，人便在最高层面上摆脱了必然王国的束缚，获得了精神的完满。’", "contemporary_case": "《黑神话：悟空》在虚幻世界中的审美漫游、戏剧名作中的‘假定性’与狂欢化剧场体验。"}}, {"figure": "普列汉诺夫 (Georgi Plekhanov) & 毕歇尔 (Karl Bücher)", "identity": "马克思主义文艺理论先驱 · 经济学家/学者 (俄国/德国)", "topic": "劳动说 (Labor Theory)：劳动先于艺术，功利先于审美", "category": "艺术起源 / 唯物史观劳动起源论", "sources": [{"book": "朱晓军版", "page": "原书 P26 / 扫描件 P45", "section": "1.1 艺术起源的主要学说"}, {"book": "马工程版", "page": "原书 P186 / 扫描件 P194", "section": "第七章 艺术的发展"}], "quote": "“人类由功利主义的观点过渡到审美的观点……劳动先于艺术，总之，人最初是从功利的观点来观察事物和现象的，只是后来才过渡到审美的观点。”（普列汉诺夫《没有地址的信》）", "detailed_text": "恩格斯在《劳动在从猿到人的转变过程中的作用》中指出‘劳动创造了人本身’。毕歇尔在《劳动与节奏》中论证原始劳动中的动作呼号和身体节奏演化为最早的诗歌与音乐；普列汉诺夫在《没有地址的信》中通过大量原始民族人类学实证，证明原始狩猎、采摘等物质生产活动在先，为艺术创造提供了生理基础（手的精巧）、心理能力（抽象概括能力）以及形式节奏的最初来源。", "analysis_guide": {"prompt_scenario": "材料题通常给出鲁迅关于‘杭育杭育’的论述，或者古代劳动号子、采茶山歌的形成，提问：'为什么说物质生产劳动是艺术发生的决定性动因？'", "breakthrough_thesis": "唯物史观劳动起源论确立了物质生活资料生产作为一切人类精神文化活动的根本物质前提，科学揭示了审美意识从‘物之实用功利’向‘超功利的精神自由’的历史跃迁辩证法。", "knowledge_network": ["鲁迅呼应名句：“我们的祖先……抬不动了，大家叫‘杭育杭育’，这就是创作的发生。”；", "辩证法核心：‘功利先于审美’并不意味着审美等同于功利，而恰恰是人类在征服自然的劳动实践中确证自身力量，最终将劳动创造的肯定性体验升华为主客体统一的审美享受。"], "essay_template": "在回答劳动说分析题时应重点点出转化机制：‘劳动不仅锤炼了艺术家精巧的双臂与敏锐的眼力，更在原始劳作的协同律动中催生了人类对节奏、对称、比例的形式美感。正如普列汉诺夫所指出的，艺术绝非凭空掉落的灵感火花，而是人类实践力量在感性形式中的自我确证。’", "contemporary_case": "黄河纤夫号子、传统非遗扎染刺绣中由劳作技艺向美学意境的升华。"}}, {"figure": "亚里士多德 (Aristotle)", "identity": "古希腊百科全书式思想家 · 《诗学》作者", "topic": "摹仿说：摹仿是人的天性本能，在摹仿中获得求知的快感", "category": "艺术起源 / 古典认识论", "sources": [{"book": "朱晓军版", "page": "原书 P20 / 扫描件 P39", "section": "1.1 艺术起源的主要学说"}, {"book": "马工程版", "page": "原书 P181 / 扫描件 P189", "section": "第七章 艺术的发展"}], "quote": "“摹仿出自人的天性……人在摹仿中获得求知的快乐，即使是看见可怕的事物（如死尸），画成逼真的图像，人们也会由衷地感到愉悦。”（《诗学》）", "detailed_text": "与柏拉图把摹仿贬低为幻相不同，亚里士多德在《诗学》中从人类认识心理机制探讨艺术起源。他提出两大根源：①摹仿是人类童年时期就具备的天然本能，人通过摹仿学习知识；②从摹仿作品中获取求知快感是全人类的共同天性。亚里士多德强调，诗人的职责不在于记录已经发生的事情，而在于摹仿可能发生的事情，即按照可然律与必然律表现具有普遍性本质的事物，因此‘诗比历史更真实、更富有严肃的哲学意味’。", "analysis_guide": {"prompt_scenario": "材料题考察纪录片真实性、现实主义影视创作原则，或者考察观众面对惊悚/悲剧性惨烈画面时为何依然获得美感体验。", "breakthrough_thesis": "亚里士多德摹仿说完成了艺术认识论的伟大奠基，将艺术从柏拉图的‘幻相深渊’中拯救出来，确立了艺术反映客观世界普遍规律与人类求知本能的崇高价值。", "knowledge_network": ["与柏拉图对比：柏拉图认为摹仿只及皮毛（隔三层）；亚里士多德认为摹仿直达本质（揭示可然律与必然律）；", "延伸卡塔西斯（净化说）：摹仿悲剧引发怜悯与恐惧，使过度的负面情绪得到宣泄与理性调适。"], "essay_template": "分析现实主义艺术深度时必背：‘亚里士多德在《诗学》中早已断言，艺术创作不是对琐碎表象的机械翻版，而是遵循必然律与可然律对生活普遍规律的提炼。正是在这种富于哲学意味的艺术摹仿中，受众超越了感官的局限，抵达了对世界本质的理性洞察。’", "contemporary_case": "现实主义力作《我不是药神》中对社会痛点的大胆摹仿与典型化提炼、纪录电影对生命原生态的凝视。"}}, {"figure": "列夫·托尔斯泰 (Leo Tolstoy) & 科林伍德 (R. G. Collingwood)", "identity": "俄国现实主义文学巨匠 / 英国新黑格尔主义哲学家", "topic": "表现说 (Expression Theory)：艺术是情感的交流与内心经验的传达", "category": "艺术起源 / 情感表现论", "sources": [{"book": "朱晓军版", "page": "原书 P23 / 扫描件 P42", "section": "1.1 艺术起源的主要学说"}, {"book": "马工程版", "page": "原书 P184 / 扫描件 P192", "section": "第七章 艺术的发展"}], "quote": "“在自己心里唤起曾经体验过的感情，在唤起这种感情之后，用动作、线条、色彩，声音以及言词所表达的形象传达出来……使别人也体验到这同样的感情——这就是艺术活动。”（托尔斯泰《艺术论》）", "detailed_text": "托尔斯泰将艺术定义为一种人类‘情感交流的器官’，其重要性不亚于言语作为思想交流的器官；克罗齐（Benedetto Croce）与科林伍德则在哲学层面深化‘直觉即表现’与‘艺术即表现’。科林伍德在《艺术原理》中严密区分了‘艺术’与‘技艺’、‘艺术’与‘巫术或娱乐’，指出真正的艺术表现是对创作者模糊内心情感的澄清与自觉呈现，而不是为了预先谋算好的实用效果（商业卖钱或纯粹挑逗感官刺激）。", "analysis_guide": {"prompt_scenario": "材料题通常给出表现主义绘画、先锋艺术电影、或者关于‘商业爆米花电影 vs 真正作者电影’的争鸣材料。", "breakthrough_thesis": "表现说将艺术起源与本质的核心视界从‘外在客体世界的描摹’彻底拉回到‘人类主观心灵宇宙的抒发与情感共振’，确立了主体性在艺术生产中的中心地位。", "knowledge_network": ["与摹仿说二元对立：摹仿说重‘客观再现’，表现说重‘主观表现’；", "苏珊·朗格‘情感符号’理论的延伸：艺术是人类情感的非推理符号形式创造，艺术表现的是普遍的人类情感结构，而非私人个体的歇斯底里宣泄。"], "essay_template": "论述创作者情怀与作品感染力时：‘托尔斯泰对艺术的真谛有着精辟的洞察：真正的艺术作品是一座架设在心灵与心灵之间的桥梁。它拒绝冷冰冰的技术炫耀，而是以高度真挚的情感体验唤醒受众内心的共鸣，让隔绝的个体在审美震撼中体验到同舟共济的人性光辉。’", "contemporary_case": "梵高《星空》中燃烧扭曲的情感笔触、王家卫电影中具有高度主观表现色彩的抽帧慢门与独白视听语言。"}}]}, {"id": "function_value", "name": "第三章 艺术的功能与价值体系", "icon": "⚡", "summary": "中西思想史上关于艺术社会价值与审美功能的论争：孔子‘兴观群怨’、贺拉斯‘寓教于乐’、亚里士多德‘净化说’、席勒‘审美教育’与康德‘无利害感’。", "exam_frequency": "★★★★★（极高频，材料题常考艺术社会担当与美育）", "items": [{"figure": "孔子 (Confucius)", "identity": "儒家学派创始人 · 伟大思想家与教育家 (中国春秋)", "topic": "“兴观群怨” 与诗教乐教：成于乐与移风易俗", "category": "艺术功能 / 儒家诗教观", "sources": [{"book": "朱晓军版", "page": "原书 P58 / 扫描件 P77", "section": "3.1 审美教育功能"}, {"book": "马工程版", "page": "原书 P38 / 扫描件 P46", "section": "第二章 艺术的功能"}], "quote": "“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君；多识于鸟兽草木之名。”（《论语·阳货》）", "detailed_text": "孔子对《诗经》的社会功能做出了高度概括：①‘兴’：感发人的审美情志与道德自觉；②‘观’：认识社会现实与民情盛衰（‘观风俗，知得失’）；③‘群’：沟通人际情感，促进社会群体的和谐融通；④‘怨’：针砭社会弊政，寄托对不公现实的理性批判与哀怨。孔子提出‘兴于诗，立于礼，成于乐’，将艺术审美置于人格塑造的最高终极阶段。", "analysis_guide": {"prompt_scenario": "材料题通常给出影视艺术如何讲好中国故事、弘扬主流价值观、反映时代风貌的政策或现实材料，提问：'结合孔子兴观群怨思想，谈谈当代艺术创作的社会责任与美育价值。'", "breakthrough_thesis": "‘兴观群怨’构成了中国古代艺术社会学与美育思想的奠基纲领，全面揭示了艺术在个体心灵润泽、社会现实认知、群体价值凝聚与社会温和批判等多维度的巨大生命力。", "knowledge_network": ["与西方‘寓教于乐’融通：贺拉斯强调道德教训，孔子更侧重‘乐而不淫，哀而不伤’的温润教化与中庸和谐；", "成于乐的当代美育启示：美育不是冷冰冰的道德灌输，而是通过感性艺术的浸润，实现道德自律向精神自如的飞跃。"], "essay_template": "论述文艺作品时代使命必背：‘孔子两千年前提出的“兴观群怨”，至今仍是衡量艺术作品思想深度与时代价值的标尺。优秀的视听创作，必以感人肺腑的审美力量（兴）唤醒心灵，以求真务实的敏锐触角（观）观照现实，以同频共振的情感力量（群）凝聚共识，以温厚深刻的反思担当（怨）推动文明前行。’", "contemporary_case": "电视剧《山海情》《觉醒年代》兼具高度思想感召力（兴）、历史真实（观）与全民破圈共鸣（群）。"}}, {"figure": "贺拉斯 (Horace)", "identity": "古罗马著名诗人 · 文艺理论家 · 《诗艺》作者", "topic": "“寓教于乐” (Aut prodesse volunt aut delectare poetae)", "category": "艺术功能 / 古典功利美学", "sources": [{"book": "朱晓军版", "page": "原书 P62 / 扫描件 P81", "section": "3.1 审美教育功能"}, {"book": "马工程版", "page": "原书 P40 / 扫描件 P48", "section": "第二章 艺术的功能"}], "quote": "“诗人的愿望应该是给人以益处，或是给人以乐趣，或是把劝谕与令人愉快的言词结合在一起……寓教于乐，既劝谕读者，又使他喜爱，才能符合众望。”", "detailed_text": "在著名的《诗艺》中，贺拉斯明确反对将艺术与道德教化割裂开来的两种偏激观点：既反对枯燥乏味的说教，也反对纯粹低俗肉欲的感官刺激。他生动地比喻道：‘就像医生在苦药碗的边缘涂抹蜂蜜一样，诗人必须借助甜美的辞藻和引人入胜的虚构情节，把崇高的道德哲理潜移默化地注入受众的心房。’教化是目的，娱乐是手段与桥梁。", "analysis_guide": {"prompt_scenario": "材料题通常给出主旋律影视作品如何摆脱‘空洞说教’，通过商业类型化包装取得票房与口碑双赢的材料。", "breakthrough_thesis": "‘寓教于乐’精准锁定了艺术教育功能与审美娱乐功能之间的辩证咬合关系，指出艺术的教育价值必须通过感官愉悦与情感打动的中介才能真正生效。", "knowledge_network": ["与中国古代‘文以载道’辩证比对：单纯的‘文以载道’若忽视‘文’的感性魅力，容易沦为空头政治宣传；贺拉斯强调教与乐的浑然一体；", "新主流电影的创作法则：好莱坞式强情节叙事与视听奇观（乐）+ 家国情怀与英雄史诗叙事（教）。"], "essay_template": "在评析主旋律电影类型化创新时套用：‘贺拉斯“寓教于乐”的古典格言在新时代重绽生机。主旋律视听创作绝不能沦为刻板的说教宣讲，唯有以精良的工业制作、扣人心弦的戏剧张力（乐）为舟楫，方能载运深沉厚重的时代精神与崇高价值（教），真正润物细无声地驶入大众心灵深处。’", "contemporary_case": "《战狼2》《长津湖》《万里归途》等新主流大片通过极致工业化视听奇观传递爱国主义核心价值。"}}, {"figure": "亚里士多德 (Aristotle)", "identity": "古希腊百科全书式思想家 · 《诗学》作者", "topic": "“净化”说 (Catharsis / 卡塔西斯)：悲剧对怜悯与恐惧情感的疏泄与陶冶", "category": "艺术功能 / 心理疗愈与美育", "sources": [{"book": "朱晓军版", "page": "原书 P65 / 扫描件 P84", "section": "3.2 审美娱乐与心理调适"}, {"book": "马工程版", "page": "原书 P42 / 扫描件 P50", "section": "第二章 艺术的功能"}], "quote": "“悲剧是对于一个严肃、完整、有一定长度的行动的摹仿……借引起怜悯与恐惧来使这种情感得到净化（卡塔西斯）。”（《诗学》第六章）", "detailed_text": "柏拉图曾指责悲剧挑动人类软弱、恐惧的非理性情绪，毒害公民心灵；亚里士多德针锋相对提出‘卡塔西斯’理论。他认为，每个人体内都积蓄着过度而危险的怜悯与恐惧等负面情绪，如果不加以排解，就会危害心灵健康与城邦秩序。悲剧通过展现英雄人物遭遇意想不到的不幸（如俄狄浦斯王），让观众在极度安全的剧场环境中体验剧烈的震颤与痛哭，从而使受压抑的情感得到无害的‘宣泄疏导’，最终恢复平静、理性与崇高，达到心理与道德的升华。", "analysis_guide": {"prompt_scenario": "材料题通常给出悲剧电影、催泪题材、或者灾难惊悚影视作品为何能带给观众深深的慰藉与精神洗礼，考察艺术的心理调适与情感代偿功能。", "breakthrough_thesis": "亚里士多德‘净化说’将艺术心理功能从消极的感官刺激升华到了人类灵魂自我疗愈与理性重塑的高度，确立了悲剧美学在西方精神谱系中的崇高地位。", "knowledge_network": ["医学净化（宣泄） vs 宗教/伦理净化（陶冶）：卡塔西斯兼具生理心理的积郁疏泄与道德理性的澄清纠正；", "弗洛伊德精神分析互文：与弗洛伊德‘心理宣泄（Catharsis）与本能升华’形成跨越千年的心理学回响。"], "essay_template": "论述悲剧美感与共情机制：‘亚里士多德的“卡塔西斯”深刻揭示了悲剧艺术直击灵魂的救赎力量。观众在银幕前为剧中人物命运所流下的热泪，决不是消极的感伤，而是一场由怜悯与恐惧催化的精神洗礼。在直面苦难与死亡的审美战栗中，人类狭隘的利己之心被涤荡一空，获得了重新拥抱生活的勇气与博大慈悲。’", "contemporary_case": "《辛德勒的名单》《霸王别姬》《活着》在巨大悲剧毁灭中引发的全人类共情与精神震颤。"}}]}, {"id": "creation_process", "name": "第四章 艺术创作论（主体、心理、过程）", "icon": "🎨", "summary": "创作主体的人文修养、灵感与心理机制（神思、迷狂、升华、无意识）、以及从动因、构思到物化外现的辩证转化过程。", "exam_frequency": "★★★★☆（高频，考查创作心态与艺术规律）", "items": [{"figure": "刘勰 (Liu Xie)", "identity": "南朝梁代文学理论家 · 《文心雕龙》作者 (中国古代文论巅峰)", "topic": "“神思”论：寂然凝虑，思接千载；悄焉动容，视通万里", "category": "艺术创作 / 中国古代心理构思论", "sources": [{"book": "朱晓军版", "page": "原书 P82 / 扫描件 P101", "section": "4.1 艺术家的神思与灵感"}, {"book": "马工程版", "page": "原书 P63 / 扫描件 P71", "section": "第三章 艺术创作"}], "quote": "“古人云：‘形在江海之上，心存魏阙之下。’神思之谓也。文之思也，其神远矣。故寂然凝虑，思接千载；悄焉动容，视通万里；吟咏之间，吐纳珠玉之声；眉睫之前，卷舒风云之色；其思理之致乎！”", "detailed_text": "刘勰在《文心雕龙·神思》篇中对艺术家的想象力构思活动做出了世界美学史中最瑰丽的描摹。他指出‘神思’即艺术想象与艺术构思的崇高境界。艺术家在静穆的精神凝思中，可以彻底突破肉体感官的时空桎梏，上通千载历史，下览万里山河；同时，神思必须以‘积学以储宝，酌理以富才，研阅以穷照’为先决基石，即渊博的学识储备、深刻的哲理透视与丰富的人生阅历。", "analysis_guide": {"prompt_scenario": "材料题通常给出编剧采风、艺术构思时文思泉涌的状态，或探讨中华优秀传统文化中‘意象生发’与当代影视视听构思的接续。", "breakthrough_thesis": "刘勰的‘神思’论是中国古代文论关于艺术心理学与审美想象机制的最高峰，深刻揭示了艺术构思‘超越物理时空局限’的高度自由性与主客体物我合一的通感奇观。", "knowledge_network": ["与陆机《文赋》互参：‘笼天地于形内，挫万物于笔端。观古今于须臾，抚四海于一瞬。’；", "与西方‘灵感论’比较：西方古典灵感多寄托于客观唯心主义的神谕神力，而中国‘神思’则强调主体内在精神的静虚澄明（陶钧文思，贵在虚静）与深厚学养阅历的积淀。"], "essay_template": "论述创作者情怀与构思深度：‘优秀的影视编导在执笔之时，必先经历刘勰所言“寂然凝虑，思接千载；悄焉动容，视通万里”的深层精神孕育。唯有让心灵挣脱现实功利的羁绊，在深邃的人文历史长河与广袤的社会现实中涵泳，方能在光影变幻中铸就直抵人心的经典力作。’", "contemporary_case": "《长安三万里》在虚实相生的光影中复原盛唐诗魂与千古诗人的精神神游。"}}, {"figure": "郑燮 (郑板桥)", "identity": "清代著名书画家 · 文学先导 · “扬州八怪”领衔代表", "topic": "创作三境界论：“眼中之竹” 到 “胸中之竹” 再到 “手中之竹”", "category": "艺术创作 / 创作过程三阶段论", "sources": [{"book": "朱晓军版", "page": "原书 P95 / 扫描件 P114", "section": "4.2 从构思到物化"}, {"book": "马工程版", "page": "原书 P67 / 扫描件 P75", "section": "第三章 艺术创作"}], "quote": "“江馆清秋，晨起看竹……其实胸中之竹，并不是眼中之竹也。因而磨墨展纸，落笔作变，盘礴奇异，倏作飞去。由此而制作之，其实手中之竹又不是胸中之竹也。”（《题画竹》）", "detailed_text": "郑板桥借画竹生动概括了艺术创作完整的辩证转化链条：①‘眼中之竹’——审美感知阶段，对客观生活原型与现实自然的细微观察；②‘胸中之竹’——艺术构思阶段，在主体心灵熔炉中对自然客体进行情感投射、意象加工与提炼，它已经浸润了主观情志；③‘手中之竹’——物化外现阶段，借助笔墨技巧与物质媒介（纸、墨、力道）进行创造性表现，受制于媒介技巧且常有意外的生发（‘落笔作变’）。", "analysis_guide": {"prompt_scenario": "材料题通常给出导演把文学原著改编为电影剧本、再把分镜头剧本现场拍摄落地的全过程，提问：'结合艺术创作规律，分析从生活现实到艺术构思再到物质媒介呈现的转化机制。'", "breakthrough_thesis": "郑板桥的‘三竹说’以极具东方哲理韵味的诗意隐喻，精准剖析了艺术创作从‘感性表象获取’经由‘审美意象酝酿’最终抵达‘物质外化呈现’的完整生命历程，深刻揭示了艺术与生活的源流辩证法。", "knowledge_network": ["艺术与生活关系：‘眼中之竹’证明艺术源于现实生活，‘胸中之竹’表明艺术高于生活，‘手中之竹’则彰显了媒介技巧的物质创造性；", "物化阻滞与技巧驾驭：苏轼曾云‘可以意得而不可口传，可以心悟而不可手授’，说明从胸中意象到手中作品必须跨越物质媒介与技法熟稔的鸿沟。"], "essay_template": "在回答创作过程与改编转化大题时：‘郑板桥的“三竹论”为我们理解影视创作提供了经典的范式支撑。从生活素材的捕捉（眼中之竹），到剧作意象的提炼（胸中之竹），再到光影调度的视听物化（手中之竹），创作是一场不断克服媒介阻力、在变量中寻求艺术升华的创生之旅。’", "contemporary_case": "王家卫执导《繁花》：从金宇澄原著的文字江湖（眼中之竹），经由导演个人记忆与上海市民美学的重构（胸中之竹），最终蜕变出极具视觉冲击力的电影级光影剧集（手中之竹）。"}}]}, {"id": "work_ontology", "name": "第五章 艺术作品论（媒介、形式、物因素）", "icon": "📜", "summary": "艺术作品的本体结构：海德格尔‘物因素与世界/大地’、麦克卢汉‘媒介即讯息’、本雅明‘机械复制与灵光’、贝尔‘有意味的形式’与陌生化理论。", "exam_frequency": "★★★★★（极高频，分析题最容易出的拔高题）", "items": [{"figure": "马丁·海德格尔 (Martin Heidegger)", "identity": "20世纪最伟大的现象学存在主义哲学家 · 《艺术作品的本源》作者 (德国)", "topic": "艺术作品的“物因素” (Dingheit) 与真理的生成：世界与大地的争执", "category": "艺术作品本体 / 存在论美学", "sources": [{"book": "朱晓军版", "page": "原书 P141 / 扫描件 P160", "section": "6.1 媒介即艺术"}, {"book": "马工程版", "page": "原书 P84 / 扫描件 P92", "section": "第四章 艺术作品"}], "quote": "“即便人们经常引证的审美体验也摆脱不了艺术作品的物因素。在建筑作品中有石质的东西，在木刻作品中有木质的东西，在绘画作品中有色彩的东西，在语言作品中有话音，在音乐作品中有声响……艺术作品存在于石头里，木刻作品存在于木头里，油画作品在色彩里存在，语言作品在语音里存在。”", "detailed_text": "在划时代的《艺术作品的本源》中，海德格尔深刻指出：任何艺术品首先都是一个‘物’。但与日常工具‘让材料消失在使用中’不同（比如粉笔在使用中磨损被忽略），艺术作品‘恰恰把材料的物性敞亮出来’：神庙建筑让岩石的沉重巍然挺立，油画让色彩灼灼发光，诗歌让音律激荡回响。海德格尔指出，艺术作品的本质是‘存在者之真理自行设置入作品’，是敞开的历史性‘世界’与深沉庇护性的‘大地’之间的永恒争执。", "analysis_guide": {"prompt_scenario": "考官给出海德格尔这段关于‘物因素/石头/色彩/语音’的名言，或者给出数字化、AI生成导致艺术作品‘去物质化/虚拟化’的材料，提问：'如何理解艺术作品的物性基础？在数字与虚构时代，艺术的物因素正在发生何种嬗变？'", "breakthrough_thesis": "海德格尔彻底超越了传统美学‘形式-内容’简单二元对立的藩篱，从存在论高度确立了艺术媒介物性（大地）作为真理栖居之所的不可替代性，为反思当代数字化虚幻生存提供了深沉的哲学支点。", "knowledge_network": ["物质本体论转向：巴赞‘电影是现实的物性木乃伊’与海德格尔物性理论形成跨领域互文；", "反思数字虚拟主义：当今生成式AI与虚拟视听将胶片、纸张、画布化作冰冷的‘二进制像素算法’，艺术作品的‘物因素’正面临被抽象虚拟代码吞噬的危险，可能导致艺术作品‘大地’根基的丧失；", "梵高的农鞋案例：海德格尔通过对梵高《农鞋》的阐释，证明正是破旧农鞋鞋具磨损的物性，敞开了辛劳农妇的世界。"], "essay_template": "解析物因素与媒介演变必背框架：‘正如海德格尔在《艺术作品的本源》中所指出的，任何伟大的艺术创造都根植于其顽强的物因素。媒介材质绝非承载理念的被动躯壳，而是敞亮事物真理的大地本身。在当前视听创作狂飙突进的数字化浪潮中，我们更需警惕过度虚拟化带来的“物性萎缩”，警惕在算法生成的空洞奇观中遗失了大地般深厚的现实质感。’", "contemporary_case": "胶片摄影独特的颗粒感与温润质感在数字时代被重估；《奥本海默》坚持使用70毫米IMAX胶片拍摄带来的震撼物质实体沉浸感。"}}, {"figure": "马歇尔·麦克卢汉 (Marshall McLuhan)", "identity": "媒介环境学派奠基人 · 多伦多学派领袖 · 预言家 (加拿大)", "topic": "“媒介即是讯息” (The medium is the message) & 人的延伸", "category": "艺术媒介 / 媒介哲学", "sources": [{"book": "朱晓军版", "page": "原书 P140 / 扫描件 P159", "section": "6.1 媒介即艺术"}, {"book": "马工程版", "page": "原书 P82 / 扫描件 P90", "section": "第四章 艺术作品"}], "quote": "“媒介即是讯息。因为对个人与社会产生影响的，正是由新的尺度引起的，我们每一项延伸产生的新尺度，或我们的任何一种新技术产生的新尺度。”", "detailed_text": "麦克卢汉在《理解媒介》中颠覆性地提出：真正塑造和控制人类交往与思维方式的，并不是媒介承载的‘具体内容’（内容往往像盗贼用来引诱看门狗的肥肉），而是‘媒介技术形式本身’。印刷术创造了线性和理性思维，电子媒介创造了重新部落化的感知，而影视视听技术则打破了文字的抽象垄断，带来多感官的全面延伸与融合。", "analysis_guide": {"prompt_scenario": "材料题通常给出流媒体平台微短剧、竖屏视频、算法推荐或VR沉浸视听对传统院线电影的冲击，提问：'结合媒介即讯息理论，分析技术形态演进如何重构当代的视听审美范式？'", "breakthrough_thesis": "‘媒介即是讯息’深刻揭示了艺术形态与人类感知结构的共构关系，表明技术媒介不是中立的搬运工具，而是深度参与并从根本上规定了艺术作品的生成逻辑与接受体验。", "knowledge_network": ["人的延伸理论：印刷术是眼睛的延伸，收音机是耳朵的延伸，视听与网络是大脑中枢神经系统的体外延伸；", "冷媒介与热媒介：电影是高清晰度、低参与度的‘热媒介’；电视与手机网络是相对粗糙但互动参与度极高的‘冷媒介’；", "媒介形态学延伸：从胶片电影到竖屏短剧，观看场景从公共影院转向私密碎片化滑动，艺术语法彻底被媒介形态重塑。"], "essay_template": "媒介变革分析题首段必杀句式：‘媒介不仅是信息传递的管道，其物理与技术形态本身就是最核心的美学讯息。正如麦克卢汉所预言的那样，新媒介的涌现必然引发人类感官比例与认知模式的重构，从大银幕的仪式崇拜到小屏幕的碎片互动，视听艺术的每一次语法革新，本质上都是媒介技术重构主体感知的生动注脚。’", "contemporary_case": "竖屏微短剧的‘三秒高潮、强反转’对传统横屏电影时空蒙太奇法则的剧烈颠覆；苹果Vision Pro等空间计算设备开启的具身视听新纪元。"}}, {"figure": "瓦尔特·本雅明 (Walter Benjamin)", "identity": "法兰克福学派最具魅力的文化批评家 · 《机械复制时代的艺术作品》作者 (德国)", "topic": "机械复制 (Mechanical Reproduction) 与“灵光” (Aura) 的消逝：仪式价值转向展演价值", "category": "艺术作品 / 现代性文化批判", "sources": [{"book": "朱晓军版", "page": "原书 P144 / 扫描件 P163", "section": "6.2 复制时代与灵光消逝"}, {"book": "马工程版", "page": "原书 P85 / 扫描件 P93", "section": "第四章 艺术作品"}], "quote": "“在机械复制时代，走向萎缩的东西正是艺术作品的‘灵光’（Aura）……机械复制技术把复制品从传统领域中解脱了出来。由于它制作了许许多多的复制品，因而它就用众多的复制品取代了独一无二的存在。”", "detailed_text": "在1936年发表的名篇《机械复制时代的艺术作品》中，本雅明阐明：古典艺术作品之所以拥有神圣的光晕（灵光），根源于其‘独一无二的时空存在’（此时此地，Hier und Jetzt）以及深植于宗教祭祀与膜拜仪式中的‘膜拜价值’。然而，照相术与电影等机械复制技术的出现，使艺术品可以被无限复制并进入千家万户，彻底剥夺了作品的原真性（Authenticity）与灵光，使艺术从封建贵族的‘仪式价值’彻底转向大众民主的‘展演价值’（Exhibition Value）与政治反思。", "analysis_guide": {"prompt_scenario": "材料题通常给出数字藏品、网络高清直播卢浮宫、AI一键批量生成名画风格等案例，提问：'如何看待技术复制对艺术作品神秘光环的消解？大众文化的民主化普及与精英艺术的黄昏。'", "breakthrough_thesis": "本雅明以辩证唯物主义的开阔眼光，既敏锐洞察到工业复制对古典纯粹审美的去神圣化，又高度肯定了复制技术瓦解封建特权、赋予大众以审美平等与政治觉醒的历史进步性。", "knowledge_network": ["辨析两极评价：阿多诺悲观地认为复制技术导致了‘文化工业的愚民商品欺骗’，而本雅明相对乐观，认为电影作为集合性的消遣接受，孕育着无产阶级批判性感知的新潜能；", "数字时代的‘后灵光’：在当代元宇宙与区块链NFT技术中，人们试图通过加密算法为原本可以随意Ctrl+C复制的数字艺术重新制造‘人为的独一无二性’，这是对本雅明灵光概念的数字化反向逆袭。"], "essay_template": "论述数字大众化与艺术平权时套用：‘本雅明以其深邃的现代性洞察启示我们：技术的进步固然让依附于独一无二时空的原真“灵光”逐渐褪色，但正是这种去神圣化的机械乃至数字复制，打破了美术馆的高墙，将艺术从少数特权阶层的膜拜祭坛，推向了全人类共享的文化平原。’", "contemporary_case": "故宫数字文物在手机端的互动全景呈现；数字AI技术复活邓丽君、张国荣全息演唱会带来的‘人工灵光’狂欢。"}}, {"figure": "克莱夫·贝尔 (Clive Bell)", "identity": "形式主义美学代表人物 · 英国艺术批评家", "topic": "“有意味的形式” (Significant Form) 与形式自主性", "category": "艺术形式 / 形式主义美学", "sources": [{"book": "朱晓军版", "page": "原书 P160 / 扫描件 P179", "section": "7.1 有意味的形式"}, {"book": "马工程版", "page": "原书 P88 / 扫描件 P96", "section": "第四章 艺术作品"}], "quote": "“在各个不同的作品中，线条、色彩以某种特殊方式组成某种形式或形式间的关系，激起我们的审美情感。这种线、色的组合与排列，这些在审美上感人的形式，我称之为‘有意味的形式’。”", "detailed_text": "贝尔在1914年《艺术》一书中建立起形式主义美学的经典旗帜。他主张把艺术作品中的‘纯形式因素’与日常现实中的‘世俗内容、叙事道德、题材故事’彻底剥离。他认为，欣赏一幅画如果必须知道画中的历史典故或道德教训，那不是真正的审美；能够激起人类独特‘审美情感’的，唯有线条、色彩、形体等视觉元素自身构成的结构与张力。‘意味’不等于客观叙事内容，而是一种超越日常感官体验的情感波澜。", "analysis_guide": {"prompt_scenario": "材料题通常给出非具象抽象派绘画（康定斯基、蒙德里安）、实验短片或电影视听纯形式探索，考察艺术作品的形式美规律与形式的相对独立性。", "breakthrough_thesis": "克莱夫·贝尔的‘有意味的形式’将艺术从沦为‘说教工具’与‘摹仿奴隶’的从属地位中彻底解放出来，确立了艺术形式自成目的、高度自律的美学主权。", "knowledge_network": ["理论局限：极端的形式主义容易切断艺术与波澜壮阔的社会现实与人类悲欢的血脉联系，沦为空洞的视觉形式游戏；", "影视视听延伸：在电影分析中，视听语言（构图、色彩冷暖、光影反差、镜头运动速度）本身就是不依赖台词的‘有意味形式’，能够直接传达人物情绪与叙事潜台词。"], "essay_template": "在论析视听语言与艺术形式时：‘正如贝尔所言，形式从来不是消极包裹内容的冷漠外壳，其自身便是富于生命律动的审美主体。在优秀的影视创作中，构图的倾斜、影调的明暗与剪辑的韵律，无不在潜移默化中织就了一张“有意味的形式”之网，在无声处引发观众灵魂深处的审美共振。’", "contemporary_case": "《奥本海默》黑白与彩色双线交织的形式隐喻；《辛德勒的名单》中黑白影调中那一抹撕心裂肺的“红衣小女孩”。"}}, {"figure": "维克托·什克洛夫斯基 (Viktor Shklovsky)", "identity": "俄国形式主义批评学派领袖 · 著名文学理论家", "topic": "“陌生化”理论 (Defamiliarization / Ostranenie)", "category": "艺术形式 / 叙事与修辞学", "sources": [{"book": "朱晓军版", "page": "原书 P164 / 扫描件 P183", "section": "7.2 艺术的形式技巧"}, {"book": "马工程版", "page": "原书 P89 / 扫描件 P97", "section": "第四章 艺术作品"}], "quote": "“艺术的技巧就是使对象陌生，使形式变得困难，增加感受的难度和时间的长度，因为感受过程本身就是审美目的，必须设法延长……艺术使石头成为石头。”", "detailed_text": "什克洛夫斯基在《作为手法的艺术》（1917）中指出：在日常生活中，人的感觉会因习惯化、自动化而变得迟钝麻木（比如每天走过的街道、朝夕相处的亲人被熟视无睹）。艺术的根本使命就在于打破这种‘感觉的自动化’。艺术家通过故意破坏日常语言规范、设置感知障碍、扭曲习惯顺序，把受众熟悉的事物以一种奇异古怪、令人震惊的新鲜方式呈现出来，从而使人重新‘恢复对事物的感受力’。", "analysis_guide": {"prompt_scenario": "材料题通常给出非线性叙事电影（诺兰《记忆碎片》）、打破第四堵墙的间离效果、超现实主义特效、或者独特的诗意镜头语言，考察艺术技巧的审美目的。", "breakthrough_thesis": "陌生化理论阐明了艺术通过‘去习惯化’拯救人类审美感知麻木的救赎功能，揭示出形式的阻滞与困难并非故弄玄虚，而是唤醒生命鲜活感觉体验的核心法宝。", "knowledge_network": ["承接布莱希特：布莱希特的戏剧‘间离效果’（Verfremdungseffekt）深受俄国形式主义陌生化启发，但布莱希特将其进一步升级为促使观众进行政治理性批判的武器；", "考场答题高分点：区分‘为陌生而陌生的技术炫技’与‘直击心灵本质的陌生化洞察’。"], "essay_template": "分析视听叙事创新必背：‘习惯化吞噬了生活，而艺术拯救了感知。正如什克洛夫斯基所洞见的，艺术的崇高使命在于通过“陌生化”的视听修辞，拉长受众审美感知的维度与阻力。通过打破俗套的叙事套路，艺术促使我们在熟悉的废墟中重新惊叹于生活的异样神采，让沉睡的石头重新成为有生命呼吸的石头。’", "contemporary_case": "毕赣电影《地球最后的夜晚》长达60分钟的3D长镜头长夜梦境；诺兰《信条》中的时间倒流反向动作视效。"}}]}, {"id": "reception_aesthetic", "name": "第六章 艺术接受与鉴赏论", "icon": "👁️", "summary": "接受美学（读者中心转向、期待视野、召唤结构与空白）、心理机制（移情说、心理距离说）、以及受众鉴赏中的知音与共鸣规律。", "exam_frequency": "★★★★★（极高频，分析题与论述题常规必考项）", "items": [{"figure": "汉斯·罗伯特·姚斯 (Hans Robert Jauss)", "identity": "康斯坦茨学派领军人 · 接受美学奠基人 (德国)", "topic": "“期待视野” (Horizon of Expectations) 与审美距离", "category": "艺术接受 / 接受美学", "sources": [{"book": "朱晓军版", "page": "原书 P208 / 扫描件 P227", "section": "9.1 艺术接受的读者中心转向"}, {"book": "马工程版", "page": "原书 P112 / 扫描件 P120", "section": "第五章 艺术接受"}], "quote": "“一部文学作品的历史，决不是在作者的笔下就终结了，作品的生活必须依赖于读者的积极参与……一部作品的审美价值取决于它的‘审美距离’，即它与读者既有的‘期待视野’之间的张力。”", "detailed_text": "姚斯在1967年发表著名演说《走向接受美学》，彻底颠覆了以往‘作者中心论’和‘文本中心论’的传统范式。他提出：①受众在接触一部作品之前，并非白纸一张，而是由其以往的审美经验、文化素养和生活经历构成了一种先验的心理图式——‘期待视野’；②平庸的作品完全顺从受众的既定期待（带来廉价的快感与通俗迎合）；③伟大的经典作品则往往制造‘审美距离’，故意打破受众原有的期待视野，引发震惊与困惑，进而促使受众重构更高的审美眼光。", "analysis_guide": {"prompt_scenario": "材料题通常给出先锋小众电影上映初期‘叫座不叫好’或‘叫好不叫座’，乃至经历多年后才被奉为神作的案例（如周星驰《大话西游》）；或探讨主流大片如何巧妙平衡大众审美习惯与艺术创新。", "breakthrough_thesis": "姚斯期待视野理论确立了受众作为艺术生命最终完成者的历史主体地位，深刻阐明了艺术价值不是凝固于文本中的静态化石，而是在受众一代代的历史阐释与期待视野打破中不断重生的动态生命。", "knowledge_network": ["与伊瑟尔配合：姚斯重在‘宏观历史维度的期待视野变迁’，伊瑟尔重在‘微观文本互动的召唤结构填补’；", "市场营销与类型片启示：商业类型电影（如悬疑片、动作片）首先要满足观众的基础类型期待，再在关键剧情节点打破局部期待以制造高潮反转。"], "essay_template": "解析经典重估与受众接受必背：‘正如姚斯所深刻指出的，一部没有被阅读和观看的作品，充其量只是沉睡的符号堆砌。真正的艺术生命正是在与受众期待视野的碰撞与重塑中得以激荡展开。一部经受住岁月洗礼的时代佳作，必将敢于走出迎合庸俗的舒适圈，以独特的思想锋芒打破固有审美惯性，引领公众走向精神感知的新大陆。’", "contemporary_case": "电影《大话西游》上映之初被视作荒诞离奇的票房毒药，随后在新世纪青年网络文化中其后现代解构精神被重新破译，期待视野发生历史性重构，终成时代图腾。"}}, {"figure": "沃尔夫冈·伊瑟尔 (Wolfgang Iser)", "identity": "现象学阐释学理论家 · 接受美学双子星之一 (德国)", "topic": "“召唤结构” (Appelstruktur) 与空白/未定点 (Gaps and Blanks)", "category": "艺术接受 / 文本阐释机制", "sources": [{"book": "朱晓军版", "page": "原书 P210 / 扫描件 P229", "section": "9.1 艺术接受的读者中心转向"}, {"book": "马工程版", "page": "原书 P114 / 扫描件 P122", "section": "第五章 艺术接受"}], "quote": "“文本只是一个充满着‘未定点’（Unbestimmtheitsstellen）与‘空白’（Blanks）的召唤结构……唯有通过读者的能动想象，将这些空白连缀、填补起来，作品的潜在意义才能现实化。”", "detailed_text": "伊瑟尔继承因加登（Roman Ingarden）的现象学文本层级理论，指出文学艺术作品并不是一个封闭自足、把一切答案都说尽的铁板一块。相反，优质的艺术文本本质上是一种‘召唤结构’，处处布满了留白、省略、模糊与未定点。这些空白构成了一种强有力的审美张力，召唤受众调动自身的想象力和生命经验去积极填补缝合。没有受众的二次创造，艺术品就只能永远停留在未完成的‘图式化外观’阶段。", "analysis_guide": {"prompt_scenario": "材料题通常给出中国画‘计白当黑’、电影中的‘留白与开放式结局’（如《盗梦空间》旋转的陀螺、《少年派的奇幻漂流》两个故事），考察艺术接受中受众的再创造机制。", "breakthrough_thesis": "伊瑟尔‘召唤结构’论从微观认知层面阐明了艺术接受本质上是一场受众与创作者协同参与的‘意义共创游戏’，确立了艺术留白的崇高智慧与审美张力来源。", "knowledge_network": ["东方美学共鸣：老子‘大音希声，大象无形’、苏轼‘言有尽而意无穷’、中国水墨画‘虚实相生，无画处皆成妙境’；", "蒙太奇理论衔接：爱森斯坦‘杂耍蒙太奇’——两个镜头的拼接本身并不直接表达思想，而是在观众大脑的‘空白跨越’中碰撞生成第三种新的观念。"], "essay_template": "论述开放式结局与视听留白艺术：‘高超的艺术巨匠从来不会将作品写死说透，而是如伊瑟尔所言，在文本的褶皱中密布引人入胜的“空白与未定点”。这些未明之言犹如一座开放的心灵剧场，召唤受众以其独一无二的生命痛感参与意义的织造，让作品在每一次的凝视与重读中绽放出千变万化的璀璨光华。’", "contemporary_case": "《盗梦空间》片尾未停稳的陀螺为观众留下的巨大解读空间；《刺客聂隐娘》中侯孝贤大量长镜头留白引发的诗意凝神。"}}, {"figure": "爱德华·布洛 (Edward Bullough)", "identity": "实验心理学美学家 · 剑桥大学教授 (英国)", "topic": "“心理距离”说 (Psychical Distance) 与海上浓雾效应", "category": "艺术鉴赏 / 审美心理学", "sources": [{"book": "朱晓军版", "page": "原书 P215 / 扫描件 P234", "section": "9.2 审美心理机制"}, {"book": "马工程版", "page": "原书 P118 / 扫描件 P126", "section": "第五章 艺术接受"}], "quote": "“当我们在大海上遭遇浓雾，危险可能随时降临。但是，如果我们能够暂时拉开‘心理距离’，抛开对沉船危险的实用焦虑，我们就会蓦然发现眼前的浓雾具有一种神秘莫测、恍如仙境的绝美画卷。”", "detailed_text": "布洛在1912年发表经典论文《作为一种美学因素和艺术原则的‘心理距离’》。他指出，审美状态的产生，关键在于主体与客体之间保持一种恰到好处的‘心理距离’。这种距离并非物理上的空间间隔，而是指在心理上‘暂时切断事物与主体实际切身利害、功利得失的现实关联’。距离太近（失距），就会陷入实用焦虑（如看悲剧因联想到自身负债而痛哭）；距离太远（超距），则无法引起情感共鸣（如看戏剧觉得假得荒谬而冷眼旁观）。", "analysis_guide": {"prompt_scenario": "材料题通常考察受众观看惊悚恐怖片、灾难片、沉浸式剧场或者VR全真模拟时，为何能在感知恐惧的同时获得巨大的审美快感。", "breakthrough_thesis": "心理距离说揭示了审美超越性与现实功利性之间微妙的心理平衡机制，指出‘在安全的距离外凝视危险与苦难’是人类将现实痛苦转化为崇高审美体验的关键枢纽。", "knowledge_network": ["与康德‘审美无利害’互证：康德在哲学上论证审美的无利害性，布洛则在心理学经验上提供了‘心理距离’的具体心理机制；", "沉浸式体验反思：当今沉浸式交互戏剧与全息VR常常追求让观众‘完全融入其中、零距离参与’，但在美学层面上必须警惕‘距离彻底归零导致的审美破坏’。"], "essay_template": "在探讨戏剧假定性与沉浸审美时：‘布洛的“心理距离”说揭示了审美活动独特的心理屏障机制。正是这道建立在虚构之上的无形距离，使受众能够在免于现实摧折的宁静港湾中，尽情品味爱恨跌宕的波澜。距离赋予了痛苦以尊严，让惊涛骇浪的灾难蜕变为涤荡心灵的崇高诗篇。’", "contemporary_case": "《泰坦尼克号》中惊天海难在银幕前引发的悲剧崇高感；沉浸式密室逃脱中玩家游走于恐惧与狂喜边界的心理机制。"}}]}, {"id": "style_movement_criticism", "name": "第七章 艺术风格、流派与艺术批评", "icon": "⚖️", "summary": "风格本体论（布封‘风格即人’）、思潮演进（古典主义、浪漫主义、现实主义、现代主义）、以及恩格斯‘美学的和历史的批评标准’。", "exam_frequency": "★★★★☆（高频，影评书评与论述大题基石）", "items": [{"figure": "乔治·布封 (Georges-Louis Buffon)", "identity": "启蒙时代自然科学家 · 法兰西学院院士", "topic": "“风格即人” (Le style est l'homme même)", "category": "艺术风格 / 风格学", "sources": [{"book": "朱晓军版", "page": "原书 P180 / 扫描件 P199", "section": "8.1 艺术风格与流派"}, {"book": "马工程版", "page": "原书 P208 / 扫描件 P216", "section": "第八章 艺术的风格、流派与思潮"}], "quote": "“知识、事实与发现都是容易被窃取并转移的……只有风格是属于作者本人的。风格就是人本身。”（布封在法兰西学院就职演讲《论风格》）", "detailed_text": "布封精辟地揭示出：外在的素材、题材、历史事件是全人类共享的公共资源，谁都可以拿去写；然而，唯有当这些材料熔铸了特定创作者独特的情感体温、个性气质、审美风骨与语言韵律时，才凝聚成了不可替代的个人‘风格’。黑格尔对此高度认同，指出风格是‘艺术家的精神个性在作品感性形式中的外在烙印’；歌德也指出风格是‘艺术所能达到的最高阶段’。", "analysis_guide": {"prompt_scenario": "材料题通常给出大导演的作者风格（如王家卫的光影、韦斯·安德森的对称调色、姜文的雄性荷尔蒙节奏），提问：'如何理解电影作者论与艺术风格的独创性？'", "breakthrough_thesis": "‘风格即人’确立了个性化审美创造在艺术生产中的最高价值标杆，揭示出艺术风格绝非浮于表面的装饰技巧，而是创作者生命体验与精神人格在感性形式中的全面绽放。", "knowledge_network": ["结合电影作者论（Auteur Theory）：特吕弗、巴赞强调真正的电影作者应当在系列作品中贯彻独特的视听风格与世界观；", "AI生成与风格抄袭争议：AI可以轻易复刻‘韦斯·安德森风格’的调色公式，但缺乏其背后的童年伤痕与怀旧忧伤，证明外在表层套路不等于内在精神‘人本身’。"], "essay_template": "论述导演风格或艺术独创性时必背：‘布封千古传诵的箴言“风格即人”，道破了艺术创造的终极奥义。题材的繁简或许可以复制，但流淌在镜头呼吸与影调韵律中的独特体温，却永远是不可剥夺的心灵印记。一个成熟的艺术巨匠，正是在岁月淬炼中将自身的人格风骨熔铸为鲜明辨识度的视听美学，从而在浩瀚的艺术星河中确立永恒的坐标。’", "contemporary_case": "韦斯·安德森《布达佩斯大饭店》极致的强迫症对称与马卡龙色调；王家卫《阿飞正传》中的无根鸟独白与慢门拖影。"}}, {"figure": "弗里德里希·恩格斯 (Friedrich Engels)", "identity": "马克思主义创始人之一 · 伟大哲学家", "topic": "现实主义原则（典型环境与典型人物）与“美学的和历史的”批评标准", "category": "艺术批评 / 现实主义文艺学", "sources": [{"book": "朱晓军版", "page": "原书 P188 / 扫描件 P207", "section": "8.2 现实主义与批评"}, {"book": "马工程版", "page": "原书 P232 / 扫描件 P240", "section": "第九章 艺术批评"}], "quote": "“据我看来，现实主义的意思是，除细节的真实外，还要真实地再现典型环境中的典型人物……批评的最高标准应当是‘美学的和历史的’标准。”（《致玛·哈克奈斯》《致斐·拉萨尔》）", "detailed_text": "恩格斯在书信中对现实主义提出了具有普遍指导意义的科学论断：①‘细节真实’是基础，但绝不能停留在琐碎自然的记录，必须上升到‘典型环境中的典型人物’，即揭示社会阶级关系与历史必然规律的深层本质；②在批评标准上，必须坚持‘美学的标准’（形式生动、形象丰满、艺术性高超）与‘历史的标准’（符合历史发展的客观前进方向、思想深刻性）的辩证统一，反对‘席勒式的把个人变成时代精神的单纯传话筒’，提倡‘莎士比亚化’的情节丰富与生动刻画。", "analysis_guide": {"prompt_scenario": "材料题通常给出重大历史题材剧作、现实主义电影对时代痛点的剖析（如《漫长的季节》《觉醒年代》），考察现实主义创作规律与马克思主义艺术批评原则。", "breakthrough_thesis": "恩格斯现实主义命题与‘美学和历史标准’为文艺创作与文艺批评树立了崇高的思想航标，指引艺术创作在时代风云的壮阔画卷中实现崇高历史站位与鲜活艺术形式的完美交融。", "knowledge_network": ["莎士比亚化 vs 席勒化：反对干瘪的概念图解，提倡从鲜活人物性格中自然流露出倾向；", "影视评析黄金公式：运用‘美学的维度’分析视听语言、镜头调度与演员表演；运用‘历史的维度’分析时代背景、阶级矛盾与社会历史前进方向。"], "essay_template": "任何影视评析大题的终极总结升华段：‘正如恩格斯所精辟指出的，最高品格的文艺批评必须坚持“美学的和历史的”双重视野。在深入剖析视听形式与叙事技巧的精妙之余（美学），更需将作品置于波澜壮阔的时代坐标中（历史），审视其是否真实再现了典型环境中的典型性格，是否为时代留下具有厚重历史体温的精神丰碑。’", "contemporary_case": "《漫长的季节》以东北下岗潮为典型环境，深刻塑造了王响、龚彪等典型平民人物命运与时代转折阵痛。"}}]}, {"id": "contemporary_future", "name": "第八章 当代嬗变、新媒介与AI生成艺术", "icon": "🤖", "summary": "法兰克福学派文化工业批判（阿多诺）、鲍德里亚‘拟像与超真实’、以及生成式人工智能（AIGC）对艺术主体性、原创性与艺术体制的颠覆性冲击。", "exam_frequency": "★★★★★（极高频，专业二/论述题必考最前沿热点）", "items": [{"figure": "特奥多尔·阿多诺 (Theodor W. Adorno) & 马克斯·霍克海默 (Max Horkheimer)", "identity": "法兰克福学派第一代领军人物 · 批判理论巨擘 (德国/美国)", "topic": "“文化工业” (Culture Industry) 批判：标准化、伪个性化与反思精神的丧失", "category": "当代艺术嬗变 / 大众文化批判", "sources": [{"book": "朱晓军版", "page": "原书 P218 / 扫描件 P237", "section": "9.3 大众文化的困境"}, {"book": "马工程版", "page": "原书 P246 / 扫描件 P254", "section": "第十章 艺术的当代嬗变"}], "quote": "“电影和广播不再需要假装是艺术了。它们公开声明自己就是工业……文化工业生产的产品具有标准化、模式化和伪个性化（Pseudo-individualization）的特征，它们向消费者许诺快乐，却通过这种预先设定的快乐剥夺了消费者的批判反思能力。”（《启蒙辩证法》）", "detailed_text": "在流亡美国期间，阿多诺与霍克海默目睹了好莱坞电影工业与流行音乐的极度繁荣，于1947年《启蒙辩证法》中创造了‘文化工业’这一极具批判性的概念。他们敏锐地揭露：文化工业借用了现代福特制流水线的生产逻辑，将本应具有自由超越性质的艺术降格为追求资本利润最大化的‘标准化消费商品’。它通过流水线套路制造感官快感，使大众在麻醉般的娱乐消遣中丧失对现实苦难的批判意识和抵抗精神。", "analysis_guide": {"prompt_scenario": "材料题通常给出院线爆米花大片公式化同质化、算法推荐造就信息茧房、微短剧‘套路化狗血爽点’泛滥等材料，提问：'结合文化工业理论，评析当代大众流行文化的工业化生产与审美异化。'", "breakthrough_thesis": "文化工业理论以如刀锋般锐利的批判锋芒，撕碎了资本主义消费社会中大众娱乐的温情面纱，敲响了警惕艺术沦为资本附庸、防止人类反思批判精神被流水线商品吞噬的历史警钟。", "knowledge_network": ["与本雅明对照：本雅明侧重肯定机械复制对打破阶层特权的革命潜能，而阿多诺则对技术的资本主义商品化应用保持冷酷的高度警惕；", "当代算法文化工业：当代抖音、快手等算法推送根据多巴胺刺激精准制造‘信息饲料’，将文化工业的‘标准化与伪个性化’推进到了前未有的精准算力时代。"], "essay_template": "在批判流媒体微短剧同质化与算法控制时必用：‘阿多诺关于文化工业的批判在当今数字时代依然震耳发聩。当视听生产沦为算法精密算计的“爽点拼盘”，表面繁复的工业矩阵下掩盖的恰是创造力的枯竭与同质化的贫困。艺术一旦甘愿沦为收割注意力的流水线商品，它便彻底背弃了启迪心智、照亮人性的精神原乡。’", "contemporary_case": "批量化复制的流水线偶像工业、短剧行业按照‘30秒卡点、逆袭打脸’固定模板流水线量产的乱象。"}}, {"figure": "让·鲍德里亚 (Jean Baudrillard)", "identity": "后现代主义思想教父 · 文化社会学家 · 《拟像与仿真》作者 (法国)", "topic": "“拟像与超真实” (Simulacra and Simulation)：符码帝国与现实的消亡", "category": "当代艺术嬗变 / 后现代拟像哲学", "sources": [{"book": "朱晓军版", "page": "原书 P148 / 扫描件 P167", "section": "6.3 数字媒介与虚拟现实"}, {"book": "马工程版", "page": "原书 P252 / 扫描件 P260", "section": "第十章 艺术的当代嬗变"}], "quote": "“拟像不再是对某块土地、某个所指、某种实体的摹仿。它是无原件的真实的表象……真实自身已不复存在，取而代之的是由模型和符码编织出的‘超真实’（Hyperreality），超真实比真实还要更真实。”", "detailed_text": "鲍德里亚在《拟像与仿真》中勾勒了影像演进的四个阶段：①影像是真实深刻的反映；②影像歪曲掩盖了真实；③影像掩盖了真实的不在场；④影像与任何真实都毫无关系，它成为纯粹自指的‘拟像’（Simulacrum）。在当代数码特效、虚拟现实与人造景观（如迪士尼乐园）中，人工合成的超高清模型取代了自然的本真，大众沉溺在精心编织的符号狂欢中，现实本身的界限被彻底抹平消解。", "analysis_guide": {"prompt_scenario": "材料题通常给出虚拟偶像（初音未来、洛天依）、AI数字替身、元宇宙虚拟城市、苹果空间计算视觉，提问：'如何理解拟像理论对当代视听审美与现实感知关系的冲击？'", "breakthrough_thesis": "拟像理论宣告了古典‘摹仿与真实’二元对称结构的彻底崩塌，精准诊断了当代高度技术化、媒介化生存中‘符号自生自殖反噬现实根基’的后现代生存境遇。", "knowledge_network": ["电影《黑客帝国》（The Matrix）思想源头：电影开篇主人公Neo藏书正是鲍德里亚的《拟像与仿真》；", "当代视听景观：绿幕与虚幻引擎LED棚拍让演员无需踏足现实大地，电影生产彻底蜕变为纯粹算法模型的代码渲染游戏。"], "essay_template": "论述数字电影、元宇宙与AI视听虚拟性：‘在鲍德里亚所洞见的“超真实”纪元，当代视听艺术正经历一场深刻的本体论颠覆。当数字技术能够无中生有地织造出比现实更绚烂、更逼真的光影奇观，艺术不再是对生活大地的深情抚摩，而演化为在符码闭环中自我繁衍的拟像游戏。我们面临的不仅是视听体验的飞跃，更是人类原真体验遭遇技术悬置的哲学追问。’", "contemporary_case": "《阿凡达：水之道》中全数字化生成的潘多拉深海异界；虚拟网红Lil Miquela代言一线奢侈品并在社交媒体引发数亿真实情感互动。"}}, {"figure": "当代学术前沿与AIGC热点专题", "identity": "2024-2027 考研命题最热风口 · 艺术学理论前沿研究", "topic": "生成式AI (AIGC) 与艺术的未来：主体性重构、数字现成品与艺术体制挑战", "category": "当代艺术前沿 / AI生成艺术", "sources": [{"book": "朱晓军版", "page": "拓展前沿 / 对应第6章 媒介即艺术", "section": "当代数字艺术新变"}, {"book": "马工程版", "page": "原书 P254 / 扫描件 P262", "section": "第十章 艺术的当代嬗变"}], "quote": "“当 Midjourney、Sora 等生成式模型只需一行提示词便能在数秒内生成媲美人类大师的画作与电影级镜头，艺术的本质正在经历继杜尚《泉》之后最剧烈的本体论震荡：艺术究竟是人类专属的精神火花，还是算力与概率统计的符号排列？”", "detailed_text": "2022年美国科罗拉多州艺术展上，杰森·艾伦使用 Midjourney 生成的画作《太空歌剧院》荣获数字艺术类一等奖，引发全球轩然大波；2024年 OpenAI 推出 Sora 文生视频大模型。生成式人工智能不仅挑战了传统艺术对‘身体技艺’和‘灵感独创’的垄断，更重构了整套艺术创作与鉴赏的链条。人从‘执笔作画的创作者’转变为‘提示词调优者、审美甄选者与后期裁决者’，艺术生产进入深度‘人机协同’新纪元。", "analysis_guide": {"prompt_scenario": "近年来各高校（尤其浙传、南艺、中传、北电）材料题极高频出题点：'结合AI绘画《太空歌剧院》获一等奖或Sora文生视频模型，谈谈你对生成式人工智能时代艺术创作本质与艺术家主体性危机的思考。'", "breakthrough_thesis": "生成式AI绝不仅是一项降本增效的辅助生产工具，而是一场彻底重构人类艺术知识生产体系的‘认知与本体论革命’。它迫使我们从迷信‘形式技艺难度’退回到追问‘人类精神情感与历史痛感’不可替代性的终极命题。", "knowledge_network": ["回扣杜尚：AI生成是超级‘数字现成品’（Digital Ready-mades）——人类艺术家做的事情就是输入指令并‘挑选’出满意的结果，正如杜尚选择小便池并命名；", "回扣海德格尔：AI生成艺术没有‘大地’（没有物理画笔的阻力与肌理），它完全栖居在赛博算力之云中；", "回扣艺术体制论：AI作品之所以能在艺术展获奖，恰恰是艺术体制（人类评委与美术馆规则）授予其合法性，说明艺术确权归根结底依然由人类社会体制所锚定。"], "essay_template": "AI专题必胜论述高分三段式结构：\n1. 【技术赋能与范式跃迁】：指出AI极大降低了创作门槛，打破了技艺壁垒，实现了从“物理手工生产”向“人机协同生成”的范式革命；\n2. 【本质辨析与主体困境】：一针见血指出AI缺乏人类的‘具身性体验’（Embodied Experience）以及对爱恨生死、苦难历史的切肤痛感，其产物本质上是海量人类过往经验的概率统计拟合，难以具备自发的价值担当与主体意识；\n3. 【终极立论与人文坚守】：坚定点出‘算力再丰沛也无法生成未曾经验的灵魂痛苦，算法再精妙也无法替代有温度的生命凝视’。在AI时代，人类艺术家的核心价值不再是画工与渲染，而是提出深刻问题的哲学洞见、审美判断力与对人类命运的人文关怀。", "contemporary_case": "《太空歌剧院》获奖风波；导演利用AI辅助完成的先锋实验短片；游戏产业中利用Midjourney全流程概念设计。"}}]}]};
+
+        let currentChapterId = RAW_DATA.chapters[0].id;
+        let currentFilter = 'all';
+        let searchQuery = '';
+        let isReciteMode = false;
+
+        const THEME_STORAGE_KEY = 'art336-eye-theme';
+        const THEME_ORDER = ['light', 'eye', 'dark'];
+        const THEME_META = {
+            light: { icon: '☀️', label: '已关闭护眼（日间模式）' },
+            eye:   { icon: '🌿', label: '已开启暖纸护眼模式' },
+            dark:  { icon: '🌙', label: '已开启暗黑护眼模式' }
+        };
+        let currentTheme = 'light';
+
+        // Elements
+        const navContainer = document.getElementById('navContainer');
+        const chapterBanner = document.getElementById('chapterBanner');
+        const cardsContainer = document.getElementById('cardsContainer');
+        const searchInput = document.getElementById('searchInput');
+        const reciteToggle = document.getElementById('reciteToggle');
+        const quickThemeBtn = document.getElementById('quickThemeBtn');
+        const backToTopBtn = document.getElementById('backToTopBtn');
+        const toast = document.getElementById('toast');
+        let toastTimer = null;
+
+        // Apply & Persist Theme
+        function applyTheme(theme, notify = false) {
+            if (!THEME_META[theme]) theme = 'light';
+            currentTheme = theme;
+            document.documentElement.setAttribute('data-theme', theme);
+            try {
+                localStorage.setItem(THEME_STORAGE_KEY, theme);
+            } catch (e) {}
+
+            document.querySelectorAll('.theme-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.theme === theme);
+            });
+            if (quickThemeBtn) {
+                quickThemeBtn.textContent = THEME_META[theme].icon;
+                quickThemeBtn.title = `当前：${THEME_META[theme].label}（点击切换）`;
+            }
+            if (notify) {
+                showToast(THEME_META[theme].label);
+            }
+        }
+
+        function initTheme() {
+            let saved = 'light';
+            try {
+                const stored = localStorage.getItem(THEME_STORAGE_KEY);
+                if (stored && THEME_META[stored]) saved = stored;
+            } catch (e) {}
+            applyTheme(saved, false);
+        }
+
+        // Init App
+        function initApp() {
+            initTheme();
+            renderNav();
+            renderContent();
+            setupEvents();
+        }
+
+        // Render Sidebar Navigation
+        function renderNav() {
+            navContainer.innerHTML = '';
+            RAW_DATA.chapters.forEach(ch => {
+                const card = document.createElement('div');
+                card.className = `nav-card ${ch.id === currentChapterId && !searchQuery ? 'active' : ''}`;
+                card.dataset.id = ch.id;
+
+                card.innerHTML = `
+                    <div class="nav-icon">${ch.icon}</div>
+                    <div class="nav-info">
+                        <div class="nav-name">
+                            <span>${ch.name}</span>
+                            <span class="nav-count">${ch.items.length} 人/考点</span>
+                        </div>
+                        <div class="nav-desc">${ch.summary}</div>
+                    </div>
+                `;
+
+                card.addEventListener('click', () => {
+                    currentChapterId = ch.id;
+                    searchQuery = '';
+                    searchInput.value = '';
+                    renderNav();
+                    renderContent();
+                    if (window.innerWidth <= 768) {
+                        card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                    }
+                });
+
+                navContainer.appendChild(card);
+            });
+        }
+
+        // Render Main Content (Banner + Cards)
+        function renderContent() {
+            let itemsToDisplay = [];
+            let activeChapter = RAW_DATA.chapters.find(c => c.id === currentChapterId);
+
+            if (searchQuery.trim() !== '') {
+                // Global search mode
+                const q = searchQuery.toLowerCase().trim();
+                chapterBanner.innerHTML = `
+                    <div class="banner-title">
+                        <span>🔍 全局检索结果</span>
+                        <span class="banner-badge">匹配关键词: "${searchQuery}"</span>
+                    </div>
+                    <div class="banner-summary">在所有章节名言、学者名、知识点及答题拓展中搜索匹配条目。</div>
+                `;
+
+                RAW_DATA.chapters.forEach(ch => {
+                    ch.items.forEach(item => {
+                        const matchText = `${item.figure} ${item.identity} ${item.topic} ${item.category} ${item.quote} ${item.detailed_text} ${item.analysis_guide.breakthrough_thesis} ${item.analysis_guide.prompt_scenario}`.toLowerCase();
+                        if (matchText.includes(q)) {
+                            itemsToDisplay.push(item);
+                        }
+                    });
+                });
+            } else {
+                // Chapter mode
+                chapterBanner.innerHTML = `
+                    <div class="banner-title">
+                        <span>${activeChapter.icon}</span>
+                        <span>${activeChapter.name}</span>
+                    </div>
+                    <div class="banner-summary">${activeChapter.summary}</div>
+                    <div class="banner-badge">${activeChapter.exam_frequency}</div>
+                `;
+                itemsToDisplay = activeChapter.items;
+            }
+
+            // Filter by book source
+            if (currentFilter !== 'all') {
+                itemsToDisplay = itemsToDisplay.filter(item =>
+                    item.sources.some(s => s.book.includes(currentFilter))
+                );
+            }
+
+            // Render cards
+            if (itemsToDisplay.length === 0) {
+                cardsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <h3>未找到匹配的学者或考点</h3>
+                        <p>请尝试更改筛选条件或搜索关键词。</p>
+                    </div>
+                `;
+                return;
+            }
+
+            cardsContainer.innerHTML = '';
+            itemsToDisplay.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'item-card';
+
+                // Source Badges
+                const sourcesHtml = item.sources.map(s =>
+                    `<span class="source-tag">📖 ${s.book} (${s.page})</span>`
+                ).join(' ');
+
+                // Knowledge Network Items
+                const networkItemsHtml = item.analysis_guide.knowledge_network.map(n =>
+                    `<li class="network-item">${n}</li>`
+                ).join('');
+
+                card.innerHTML = `
+                    <div class="card-header">
+                        <div class="figure-group">
+                            <div class="figure-name">
+                                <span>${item.figure}</span>
+                            </div>
+                            <div class="figure-identity">${item.identity}</div>
+                        </div>
+                        <div class="badge-tags">
+                            <span class="topic-badge">${item.topic}</span>
+                            ${sourcesHtml}
+                        </div>
+                    </div>
+
+                    <div class="quote-box">
+                        <div class="quote-text">${item.quote}</div>
+                        <div class="detailed-text">${item.detailed_text}</div>
+                    </div>
+
+                    <div class="analysis-container">
+                        <div class="section-label">🎯 考场材料题破题与答题扩散指南</div>
+
+                        <div class="prompt-scenario">
+                            <strong>【考题命题情境】</strong> ${item.analysis_guide.prompt_scenario}
+                        </div>
+
+                        <div class="thesis-box">
+                            <strong>【首句立论核心观点】</strong> ${item.analysis_guide.breakthrough_thesis}
+                        </div>
+
+                        <div>
+                            <div class="network-title">【知识网络辐射与踩分点】</div>
+                            <ul class="network-list">
+                                ${networkItemsHtml}
+                            </ul>
+                        </div>
+
+                        <div class="essay-template">
+                            <strong>【大题套用模版句式】</strong> ${item.analysis_guide.essay_template}
+                        </div>
+
+                        <div class="contemporary-case">
+                            <span>🎬</span>
+                            <span><strong>当代艺术/视听案例延伸：</strong>${item.analysis_guide.contemporary_case}</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <div class="card-category">
+                            所属板块：<span class="card-category-value">${item.category}</span>
+                        </div>
+                        <button class="action-btn copy-btn" data-quote="${encodeURIComponent(item.quote)}" data-thesis="${encodeURIComponent(item.analysis_guide.breakthrough_thesis)}">
+                            <span>📋</span>
+                            <span>复制答题要点</span>
+                        </button>
+                    </div>
+                `;
+
+                cardsContainer.appendChild(card);
+            });
+
+            // 手机端背诵自测点击显隐绑定
+            cardsContainer.querySelectorAll('.quote-text, .thesis-box, .network-item').forEach(el => {
+                el.addEventListener('click', () => {
+                    if (isReciteMode) {
+                        el.classList.toggle('revealed');
+                    }
+                });
+            });
+
+            // Bind Copy Buttons (含移动端兼容回退)
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const quote = decodeURIComponent(btn.dataset.quote);
+                    const thesis = decodeURIComponent(btn.dataset.thesis);
+                    const textToCopy = `【经典名言】${quote}\n【答题立论】${thesis}`;
+
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(textToCopy).then(() => {
+                            showToast('已成功复制答题金句与知识点！');
+                        }).catch(() => fallbackCopy(textToCopy));
+                    } else {
+                        fallbackCopy(textToCopy);
+                    }
+                });
+            });
+        }
+
+        function fallbackCopy(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('已成功复制答题金句与知识点！');
+            } catch (e) {
+                showToast('复制失败，请手动长按复制');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Setup Event Listeners
+        function setupEvents() {
+            // Theme Switcher Buttons
+            document.querySelectorAll('.theme-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    applyTheme(btn.dataset.theme, true);
+                });
+            });
+
+            // Floating Quick Theme Toggle
+            quickThemeBtn.addEventListener('click', () => {
+                const nextIdx = (THEME_ORDER.indexOf(currentTheme) + 1) % THEME_ORDER.length;
+                applyTheme(THEME_ORDER[nextIdx], true);
+            });
+
+            // Back to Top Button
+            window.addEventListener('scroll', () => {
+                backToTopBtn.classList.toggle('hidden', window.scrollY < 320);
+            }, { passive: true });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Search Input
+            searchInput.addEventListener('input', (e) => {
+                searchQuery = e.target.value;
+                renderContent();
+            });
+
+            // Filter Buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentFilter = btn.dataset.filter;
+                    renderContent();
+                });
+            });
+
+            // Recite Mode Toggle
+            reciteToggle.addEventListener('click', () => {
+                isReciteMode = !isReciteMode;
+                document.body.classList.toggle('recite-active', isReciteMode);
+                reciteToggle.classList.toggle('active', isReciteMode);
+                if (!isReciteMode) {
+                    document.querySelectorAll('.revealed').forEach(el => el.classList.remove('revealed'));
+                }
+                showToast(isReciteMode ? '背诵自测已开启（点击或悬停即可揭晓）' : '背诵自测已关闭');
+            });
+        }
+
+        // Show Toast Notification
+        function showToast(msg) {
+            toast.textContent = msg || '已成功复制答题金句与知识点！';
+            toast.style.display = 'block';
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.style.display = 'none';
+            }, 2200);
+        }
+
+        // Run Init
+        window.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
